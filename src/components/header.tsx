@@ -16,8 +16,8 @@ export function Header() {
 
   return (
     <header className="sticky top-0 z-40 bg-white/95 shadow-sm backdrop-blur">
-      <div className="container-page flex h-16 items-center gap-4 lg:h-20">
-        <Link href="/" aria-label={`${site.name} home`} className="shrink-0">
+      <div className="container-page flex h-20 items-center gap-4 lg:h-28">
+        <Link href="/" aria-label={`${site.name} home`} className="shrink-0 transition hover:scale-105">
           <Wordmark />
         </Link>
 

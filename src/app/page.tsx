@@ -1,5 +1,7 @@
 import Link from "next/link";
 import { Countdown } from "@/components/countdown";
+import { HeroSlider } from "@/components/hero-slider";
+import { heroSlides } from "@/data/hero-slides";
 import { Snapshot } from "@/components/snapshot";
 import { activities, divisions, testimonials } from "@/data/content";
 import { photos } from "@/data/photos";
@@ -25,7 +27,7 @@ const highlights = [
 export default function HomePage() {
   return (
     <>
-      <Hero />
+      {heroSlides.length >= 2 ? <SlidesHero /> : <Hero />}
       <section aria-labelledby="next-up" className="container-page relative z-10 -mt-10 grid gap-5 lg:grid-cols-[1fr_1.2fr]">
         <h2 id="next-up" className="sr-only">Coming up</h2>
         <Countdown label={site.countdown.label} startsAt={site.countdown.startsAt} />
@@ -146,17 +148,30 @@ export default function HomePage() {
   );
 }
 
+/** The home page's opening: full-width camp photos with the headline on top. */
+function SlidesHero() {
+  return (
+    <HeroSlider slides={heroSlides}>
+      <h1 className="max-w-3xl text-5xl font-extrabold leading-[1.02] text-white drop-shadow sm:text-6xl lg:text-7xl">Fun and friendship that last forever</h1>
+      <p className="mt-5 max-w-xl text-xl font-semibold leading-relaxed text-white drop-shadow">{site.tagline}</p>
+      <div className="mt-8 flex flex-wrap gap-3">
+        <a href={site.links.register} className="btn-sun px-7 py-3 text-lg">Register Now</a>
+        <Link href="/contact#tour" className="btn border-2 border-white px-7 py-3 text-lg text-white hover:bg-white hover:text-navy-900">Schedule a tour</Link>
+      </div>
+    </HeroSlider>
+  );
+}
+
 function Hero() {
   return (
     <section className="relative overflow-hidden bg-sky-500 pb-24 text-white">
       <div aria-hidden className="absolute -right-28 -top-36 h-56 w-56 rounded-full bg-sun-400 opacity-90 sm:-right-24 sm:-top-24 sm:h-72 sm:w-72 lg:-right-32 lg:-top-40 lg:h-[28rem] lg:w-[28rem] lg:opacity-100" />
       <div className="container-page relative grid items-center gap-12 pt-14 lg:grid-cols-[1.1fr_1fr] lg:pt-20">
         <div>
-          <p className="font-display text-sm font-bold uppercase tracking-widest text-sky-100">Jewish day camp · Newtown, Bucks County, PA</p>
           <h1 className="mt-3 text-5xl font-extrabold leading-[1.02] text-white sm:text-6xl lg:text-7xl">
             Fun and friendship that last forever
           </h1>
-          <p className="mt-5 max-w-xl text-lg leading-relaxed text-sky-50 sm:text-xl">{site.tagline} Swimming, sports, workshops and trips twice a week, in a warm and caring environment.</p>
+          <p className="mt-5 max-w-xl text-xl font-semibold leading-relaxed text-white">{site.tagline} Swimming, sports, workshops and trips twice a week, in a warm and caring environment.</p>
           <div className="mt-8 flex flex-wrap gap-3">
             <a href={site.links.register} className="btn-sun px-7 py-3 text-lg">Register Now</a>
             <Link href="/contact#tour" className="btn border-2 border-white px-7 py-3 text-lg text-white hover:bg-white hover:text-navy-900">Schedule a tour</Link>

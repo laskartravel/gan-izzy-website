@@ -7,7 +7,7 @@ export function PageHero({ eyebrow, title, children }: { eyebrow: string; title:
       <div className="container-page relative py-14 sm:py-20">
         <p className="font-display text-sm font-bold uppercase tracking-widest text-sky-100">{eyebrow}</p>
         <h1 className="mt-2 max-w-3xl text-4xl font-extrabold leading-tight text-white sm:text-5xl">{title}</h1>
-        {children && <div className="mt-4 max-w-2xl text-lg leading-relaxed text-sky-50">{children}</div>}
+        {children && <div className="mt-4 max-w-2xl text-xl font-semibold leading-relaxed text-white">{children}</div>}
       </div>
     </div>
   );

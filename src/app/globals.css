@@ -4,14 +4,14 @@
 
 @layer base {
   html { scroll-behavior: smooth; }
-  body { @apply bg-cream text-navy-900 font-sans antialiased; }
+  body { @apply bg-white text-navy-900 font-sans antialiased lg:text-[1.0625rem]; }
   h1, h2, h3 { @apply font-display text-navy-900; }
   :focus-visible { @apply outline outline-[3px] outline-offset-2 outline-sky-600; }
   [id] { scroll-margin-top: 7rem; }
 }
 
 @layer components {
-  .container-page { @apply mx-auto w-full max-w-6xl px-4 sm:px-6; }
+  .container-page { @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-10; }
   .btn { @apply inline-flex items-center justify-center rounded-full px-5 py-2.5 font-display text-base font-bold transition-colors; }
   .btn-sun { @apply btn bg-sun-400 text-navy-900 hover:bg-sun-500; }
   .btn-navy { @apply btn bg-navy-800 text-white hover:bg-navy-700; }

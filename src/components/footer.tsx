@@ -9,7 +9,7 @@ export function Footer() {
     <footer className="mt-24 bg-navy-900 text-sky-100">
       <div className="container-page grid gap-10 py-14 md:grid-cols-[1.4fr_1fr_1fr]">
         <div>
-          <Wordmark light />
+          <Wordmark large />
           <p className="mt-4 max-w-sm leading-relaxed">
             Gan Izzy summer day camp of Bucks County offers a range of exciting activities, field trips, swimming, sports, crafts, and workshops all in a warm and caring environment.
           </p>
