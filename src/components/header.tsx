@@ -4,10 +4,10 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { nav } from "@/data/nav";
-import { phoneDisplay, phoneHref, site } from "@/site.config";
+import { phoneHref, site } from "@/site.config";
 import { Wordmark } from "./wordmark";
 
-// Top of every page: phone and email, the menu, and the two main buttons (Register Now and
+// Top of every page: the menu and the two main buttons (Register Now and
 // Parent Login). On phones the menu folds into a "Menu" button, but both buttons stay visible.
 export function Header() {
   const [open, setOpen] = useState(false);
@@ -16,16 +16,6 @@ export function Header() {
 
   return (
     <header className="sticky top-0 z-40 bg-white/95 shadow-sm backdrop-blur">
-      <div className="hidden bg-navy-800 text-sm text-white md:block">
-        <div className="container-page flex h-9 items-center justify-between">
-          <p>Newtown, Bucks County, PA</p>
-          <p className="flex gap-6">
-            <a href={phoneHref} className="hover:underline">{phoneDisplay}</a>
-            <a href={`mailto:${site.email}`} className="hover:underline">{site.email}</a>
-          </p>
-        </div>
-      </div>
-
       <div className="container-page flex h-16 items-center gap-4 lg:h-20">
         <Link href="/" aria-label={`${site.name} home`} className="shrink-0">
           <Wordmark />

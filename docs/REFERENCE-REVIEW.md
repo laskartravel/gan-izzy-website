@@ -6,7 +6,7 @@ diamondridgecamps.com, woodmontdaycamp.com. Only layout ideas were taken: no tex
 | What the references do well | How the new Gan Izzy site does it |
 |---|---|
 | Two clear calls to action always in the header (Briarwood "Get Started", Diamond Ridge "Request Info / Enroll", Woodmont "Learn More / Enroll Now") | **Register Now** (yellow) and **Parent Login** in the header on every page; on phones they get their own row under the logo |
-| Phone and email in a thin top bar (Diamond Ridge, Woodmont) | Navy top bar with phone and email on tablet and desktop |
+| Phone and email in a thin top bar (Diamond Ridge, Woodmont) | Left out at the camp's request (Nov 26); phone and email are in the footer, on Contact and in the phone menu |
 | Season dates right under the header (Woodmont "Summer 2027 Dates") | Countdown and the Winter Day Camp card overlap the hero |
 | Big friendly headline over camp imagery (all three) | "Fun and friendship that last forever" (the old site's own line) with real Gan Izzy snapshots |
 | Program cards by age (Diamond Ridge Lower/Upper/Teen, Briarwood quick-link cards) | Five division cards, plus "Plan your summer" cards for parents |
