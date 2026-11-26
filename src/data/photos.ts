@@ -32,4 +32,11 @@ export const photos = {
   poolGroup: p("pool-group", "A group of girls in the pool", 900, 469),
   crafts: p("crafts", "Girls drawing and coloring together at a craft table", 900, 736),
   sports: p("sports", "Boys playing ball on the big grass field", 900, 600),
+  miniBoysHug: p("mini-boys-hug", "Two Mini Gan Izzy boys hugging on the playground", 900, 1200),
+  miniSlide: p("mini-slide", "A Mini Gan Izzy girl going down the slide", 900, 1200),
+  miniPizza: p("mini-pizza", "A Mini Gan Izzy boy holding up the pizza he made", 900, 1200),
+  miniBaking: p("mini-baking", "A Mini Gan Izzy girl stirring batter", 900, 1200),
+  miniPlayground: p("mini-playground", "A smiling Mini Gan Izzy girl on the playground", 900, 1200),
+  miniPizzaGirl: p("mini-pizza-girl", "A Mini Gan Izzy girl with the pizza she made", 900, 1200),
+  miniCake: p("mini-cake", "A Mini Gan Izzy boy in a paper crown with a cake", 900, 1200),
 };

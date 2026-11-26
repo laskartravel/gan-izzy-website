@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import { PageHero } from "@/components/page-hero";
+import { photos } from "@/data/photos";
 import { site } from "@/site.config";
 
 export const metadata: Metadata = {
@@ -30,6 +32,15 @@ export default function MiniGanIzzyPage() {
           </ul>
           <a href={site.links.register} className="btn-sun mt-6 w-full">Register for Mini Gan Izzy</a>
         </aside>
+      </section>
+      <section aria-label="Mini Gan Izzy photos" className="container-page mt-14">
+        <ul className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-6">
+          {[photos.miniBoysHug, photos.miniPizzaGirl, photos.miniBaking, photos.miniPizza, photos.miniSlide, photos.miniPlayground].map((ph) => (
+            <li key={ph.src}>
+              <Image src={ph.src} alt={ph.alt} width={ph.width} height={ph.height} sizes="(min-width: 1024px) 16vw, (min-width: 640px) 33vw, 50vw" className="aspect-[3/4] w-full rounded-2xl object-cover shadow-md" />
+            </li>
+          ))}
+        </ul>
       </section>
     </>
   );
