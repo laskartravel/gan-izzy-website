@@ -21,7 +21,7 @@ const highlights = [
   { ...activities[1], photo: photos.swim2 },
   { ...activities[2], photo: photos.tripGroup1 },
   { ...activities[0], photo: photos.volleyball2 },
-  { ...activities[7], photo: photos.friends2 },
+  { ...activities[7], photo: photos.challah2 },
 ];
 
 export default function HomePage() {
