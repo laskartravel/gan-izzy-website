@@ -1,0 +1,58 @@
+import Link from "next/link";
+import { nav } from "@/data/nav";
+import { addressLine, phoneDisplay, phoneHref, site } from "@/site.config";
+import { Wordmark } from "./wordmark";
+
+export function Footer() {
+  const year = new Date().getFullYear();
+  return (
+    <footer className="mt-24 bg-navy-900 text-sky-100">
+      <div className="container-page grid gap-10 py-14 md:grid-cols-[1.4fr_1fr_1fr]">
+        <div>
+          <Wordmark light />
+          <p className="mt-4 max-w-sm leading-relaxed">
+            Gan Izzy summer day camp of Bucks County offers a range of exciting activities, field trips, swimming, sports, crafts, and workshops all in a warm and caring environment.
+          </p>
+          <address className="mt-5 not-italic leading-relaxed">
+            {site.building}
+            <br />
+            {addressLine}
+            <br />
+            <a href={phoneHref} className="text-white hover:underline">{phoneDisplay}</a>
+            <br />
+            <a href={`mailto:${site.email}`} className="text-white hover:underline">{site.email}</a>
+          </address>
+        </div>
+
+        <nav aria-label="Footer">
+          <h2 className="font-display text-lg font-bold text-white">Explore</h2>
+          <ul className="mt-3 space-y-2">
+            {nav.map((item) => (
+              <li key={item.href}><Link href={item.href} className="hover:text-white hover:underline">{item.label}</Link></li>
+            ))}
+            <li><Link href="/winter-camp" className="hover:text-white hover:underline">Winter Day Camp</Link></li>
+          </ul>
+        </nav>
+
+        <div>
+          <h2 className="font-display text-lg font-bold text-white">Families &amp; staff</h2>
+          <ul className="mt-3 space-y-2">
+            <li><a href={site.links.register} className="hover:text-white hover:underline">Register Now</a></li>
+            <li><a href={site.links.parentLogin} className="hover:text-white hover:underline">Parent Login</a></li>
+            <li><a href={site.links.staffApplication} className="hover:text-white hover:underline">Staff Applications</a></li>
+            <li><a href={site.links.staffLogin} className="hover:text-white hover:underline">Staff Login</a></li>
+          </ul>
+        </div>
+      </div>
+      <div className="border-t border-white/10">
+        <div className="container-page flex flex-col gap-2 py-5 text-sm sm:flex-row sm:justify-between">
+          <p>© {year} {site.longName}. A 501(c)(3) nonprofit organization.</p>
+          <p className="flex gap-4">
+            <Link href="/privacy" className="hover:text-white hover:underline">Privacy Policy</Link>
+            <a href={site.affiliate.url} className="hover:text-white hover:underline">{site.affiliate.name}</a>
+          </p>
+        </div>
+      </div>
+    </footer>
+  );
+}

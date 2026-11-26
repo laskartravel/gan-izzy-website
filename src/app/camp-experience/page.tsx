@@ -1,0 +1,111 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { PageHero } from "@/components/page-hero";
+import { Snapshot } from "@/components/snapshot";
+import { activities, divisions, trips } from "@/data/content";
+import { photos } from "@/data/photos";
+import { schedules2026 } from "@/data/downloads";
+
+export const metadata: Metadata = {
+  title: "Camp Experience",
+  description: "Swimming, sports, trips twice a week, baking, workshops and Jewish pride: a day at Gan Izzy Day Camp, with divisions from Mini Gan Izzy (ages 3–4) to Pioneers (girls age 13).",
+  alternates: { canonical: "/camp-experience" },
+};
+
+const activityPhotos = [photos.volleyball1, photos.swim1, photos.waterpark1, photos.challah2, photos.reptile1, photos.friends4, photos.crafts, photos.friends3];
+
+export default function CampExperiencePage() {
+  return (
+    <>
+      <PageHero eyebrow="Camp experience" title="There’s never a dull moment at Gan Izzy">
+        <p>A range of exciting activities, field trips, swimming, sports, crafts, and workshops, all in a warm and caring environment.</p>
+      </PageHero>
+
+      <section id="activities" aria-labelledby="activities-title" className="container-page mt-16">
+        <p className="eyebrow">Activities &amp; adventures</p>
+        <h2 id="activities-title" className="section-title">What campers do</h2>
+        <ul className="mt-10 grid gap-6 md:grid-cols-2">
+          {activities.map((a, i) => (
+            <li key={a.title} className="card flex gap-5">
+              <Snapshot photo={activityPhotos[i]} tilt={i % 2 ? 3 : -3} className="w-32 shrink-0 self-start" />
+              <div>
+                <h3 className="text-2xl font-extrabold">{a.title}</h3>
+                <p className="mt-2 leading-relaxed text-navy-700">{a.text}</p>
+              </div>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <section aria-labelledby="trips-title" className="container-page mt-16">
+        <div className="rounded-[2.5rem] bg-sun-400 p-8 sm:p-12">
+          <h2 id="trips-title" className="text-3xl font-extrabold">Two trip days a week</h2>
+          <p className="mt-2 max-w-2xl text-lg">Trips vary by age group. Places Gan Izzy campers have gone include:</p>
+          <ul className="mt-6 flex flex-wrap gap-2">
+            {trips.map((t) => <li key={t} className="rounded-full bg-white px-4 py-2 font-display font-bold">{t}</li>)}
+          </ul>
+        </div>
+      </section>
+
+      <section id="divisions" aria-labelledby="divisions-title" className="container-page mt-20">
+        <p className="eyebrow">Our divisions</p>
+        <h2 id="divisions-title" className="section-title">Entering preschool to age 13</h2>
+        <p className="mt-3 max-w-3xl text-lg text-navy-700">Age-appropriate groups with our core values of safety, fun, friendship, encouragement, and Jewish pride. Every division includes sports, creative arts and crafts, swim and water fun, trips, games and performances, and lots of camp spirit.</p>
+        <ul className="mt-8 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+          {divisions.map((d) => (
+            <li key={d.name} className="card">
+              <h3 className="text-2xl font-extrabold">{d.name}</h3>
+              <p className="mt-1 font-bold text-sky-700">{d.group}</p>
+              <p className="mt-3 leading-relaxed text-navy-700">{d.text}</p>
+              {d.name === "Mini Gan Izzy" && <Link href="/camp-experience/mini-gan-izzy" className="link mt-4 inline-block">More about Mini Gan Izzy</Link>}
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <section id="jewish-life" aria-labelledby="jewish-title" className="container-page mt-20 grid items-center gap-10 lg:grid-cols-2">
+        <div>
+          <p className="eyebrow">Jewish pride at Gan Izzy</p>
+          <h2 id="jewish-title" className="section-title">Where Jewish identity is celebrated every day</h2>
+          <div className="prose-camp">
+            <p>Jewish pride is woven into everyday camp life at Gan Izzy. Campers experience Judaism through fun, hands-on activities that are joyful, meaningful, and age-appropriate.</p>
+            <p>Through challah baking, Shabbat celebrations, Jewish songs, stories, art projects, food art activities, themed carnivals and Israel-focused activities, children build a strong connection to their Jewish heritage.</p>
+            <p className="font-display text-xl font-bold text-navy-900">Our goal is simple: for every child to leave camp feeling proud to be Jewish.</p>
+          </div>
+        </div>
+        <div className="grid grid-cols-2 gap-4">
+          <Snapshot photo={photos.challah1} tilt={-3} />
+          <Snapshot photo={photos.challah2} tilt={3} className="mt-8" />
+        </div>
+      </section>
+
+      <section aria-labelledby="sports-title" className="mt-20 bg-sky-50 py-16">
+        <div className="container-page grid gap-10 lg:grid-cols-[1.3fr_1fr]">
+          <div>
+            <p className="eyebrow">Sports &amp; athletics</p>
+            <h2 id="sports-title" className="section-title">Teamwork, sportsmanship &amp; confidence</h2>
+            <div className="prose-camp">
+              <p>At Gan Izzy, sports are more than just games. They’re a place where campers build confidence, teamwork, coordination, and good sportsmanship. Our athletics program is upbeat, inclusive, and designed so every child can shine.</p>
+              <p>Campers learn fundamentals through age-appropriate drills and games. We focus on effort, improvement, and enjoying the game, not just winning. Activities are adjusted by age group so younger campers feel successful and older campers stay challenged.</p>
+            </div>
+          </div>
+          <div className="grid grid-cols-2 gap-4 self-center">
+            <Snapshot photo={photos.volleyball2} tilt={-2} />
+            <Snapshot photo={photos.sports} tilt={3} />
+          </div>
+        </div>
+      </section>
+
+      <section id="schedules" aria-labelledby="schedules-title" className="container-page mt-20">
+        <p className="eyebrow">Weekly schedules</p>
+        <h2 id="schedules-title" className="section-title">Summer 2026 schedules</h2>
+        <p className="mt-3 max-w-2xl text-lg text-navy-700">Get a taste of the trips, activities and workshops from last summer. Each schedule opens as a PDF.</p>
+        <ul className="mt-6 flex flex-wrap gap-3">
+          {schedules2026.map((s) => (
+            <li key={s.href}><a href={s.href} className="btn-outline">{s.label}</a></li>
+          ))}
+        </ul>
+      </section>
+    </>
+  );
+}
