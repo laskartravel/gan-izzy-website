@@ -11,7 +11,7 @@ export const photos = {
   swim1: p("swim-1", "Boys in camp shirts floating on tubes in a lazy river", 900, 675),
   swim2: p("swim-2", "Campers waving in the pool", 900, 674),
   swim3: p("swim-3", "Two campers in goggles resting at the edge of the pool", 900, 653),
-  tripGroup1: p("trip-group-1", "Campers in camp shirts in front of a bounce house", 900, 706),
+  tripGroup1: p("trip-group-1", "Two boys in camp shirts on an amusement park ride", 900, 675),
   tripGroup2: p("trip-group-2", "Two smiling campers in orange camp shirts", 900, 990),
   tripGroup3: p("trip-group-3", "Girls in Camp Gan Izzy shirts giving a thumbs up at an amusement park", 900, 675),
   climb: p("climb", "Two girls in Camp Gan Izzy shirts at a trampoline park", 774, 883),
