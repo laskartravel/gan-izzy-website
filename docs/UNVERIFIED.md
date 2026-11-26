@@ -31,6 +31,6 @@ conflicting, or not checkable there. Each one says what the new site shows now a
 18. **Photo descriptions** (for screen readers) were written by looking at each photo; no names are used.
 19. **Videos.** Two videos from the old site's video host (150 MB and 296 MB). Their content and year were not reviewed.
 20. **Privacy policy.** The old one was ChabadOne's generic text (Facebook data deletion, Chabad.org as provider). A short factual policy about this website was written instead; it needs the camp's review.
-21. **Logo.** The old logo couldn't be saved on its own; a simple "GI Gan Izzy" placeholder is used until the official file is sent.
+21. **Logo.** Done: the Camp Gan Izzy logo (sent Nov 26) is in the header, footer and browser tab; the site's orange and navy match it.
 22. **Hebrew School** link (funhebrewschool.com) kept from the old menu. Still the right site?
 23. **No social media accounts** were linked anywhere on the old site. Add them if they exist.
