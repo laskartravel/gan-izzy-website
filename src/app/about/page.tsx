@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
+import courtTall from "../../../public/photos/court-tall.jpg";
 import { PageHero } from "@/components/page-hero";
 import { Snapshot } from "@/components/snapshot";
 import { testimonials } from "@/data/content";
@@ -69,12 +71,7 @@ export default function AboutPage() {
             <p>The full size indoor swimming pool we use boasts diving boards, and swimming is monitored by trained and licensed aquatics professionals.</p>
           </div>
         </div>
-        <div className="grid grid-cols-2 gap-4">
-          <Snapshot photo={photos.swim3} tilt={-3} />
-          <Snapshot photo={photos.volleyball1} tilt={3} className="mt-8" />
-          <Snapshot photo={photos.sports} tilt={2} />
-          <Snapshot photo={photos.poolGroup} tilt={-2} className="mt-8" />
-        </div>
+        <Image src={courtTall} alt="The outdoor basketball court with the Gan Izzy logo painted on it, campers playing volleyball beyond" sizes="(min-width: 1024px) 40vw, 100vw" placeholder="blur" className="mx-auto h-[32rem] w-full max-w-lg rounded-[2rem] object-cover shadow-xl" />
       </section>
 
       <section id="families" aria-labelledby="families-title" className="mt-20 bg-sky-50 py-16">

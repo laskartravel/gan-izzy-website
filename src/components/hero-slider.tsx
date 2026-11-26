@@ -21,7 +21,7 @@ export function HeroSlider({ slides, children }: { slides: Slide[]; children: Re
   }, [playing, slides.length]);
 
   return (
-    <section aria-roledescription="carousel" aria-label="Camp photos" className="relative h-[34rem] overflow-hidden bg-navy-900 sm:h-[38rem] lg:h-[44rem]">
+    <section aria-roledescription="carousel" aria-label="Camp photos" className="relative h-[40rem] overflow-hidden bg-navy-900 sm:h-[38rem] lg:h-[44rem]">
       {slides.map((s, i) => (
         <Image
           key={s.image.src}
@@ -36,7 +36,7 @@ export function HeroSlider({ slides, children }: { slides: Slide[]; children: Re
         />
       ))}
       <div aria-hidden className="absolute inset-0 bg-gradient-to-r from-navy-900/75 via-navy-900/35 to-transparent" />
-      <div className="container-page relative flex h-full flex-col justify-center text-white">{children}</div>
+      <div className="container-page relative flex h-full flex-col justify-center pb-20 text-white">{children}</div>
       <div className="absolute bottom-16 left-1/2 flex -translate-x-1/2 items-center gap-3">
         <button type="button" onClick={() => setPlaying(!playing)} className="rounded-full bg-white/20 px-3 py-1 text-sm font-bold text-white hover:bg-white/30">
           {playing ? "Pause" : "Play"}

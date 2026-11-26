@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { Countdown } from "@/components/countdown";
 import { HeroSlider } from "@/components/hero-slider";
@@ -15,11 +16,10 @@ const quickFacts = [
   { label: "Lunch", value: "Kosher, included" },
 ];
 
+// Shown with large photos, so only activities with a sharp camp photo (the rest are on Camp Experience).
 const highlights = [
   { ...activities[1], photo: photos.swim2 },
-  { ...activities[2], photo: photos.waterpark2 },
-  { ...activities[3], photo: photos.challah1 },
-  { ...activities[4], photo: photos.reptile2 },
+  { ...activities[2], photo: photos.tripGroup1 },
   { ...activities[0], photo: photos.volleyball2 },
   { ...activities[7], photo: photos.friends2 },
 ];
@@ -44,11 +44,11 @@ export default function HomePage() {
       <section aria-labelledby="days" className="container-page mt-24">
         <p className="eyebrow">Every day at Gan Izzy</p>
         <h2 id="days" className="section-title max-w-2xl">Much more than a break from the school routine</h2>
-        <ul className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {highlights.map((h, i) => (
-            <li key={h.title} className="card flex gap-4">
-              <Snapshot photo={h.photo} tilt={i % 2 ? 2 : -2} className="w-28 shrink-0 self-start" />
-              <div>
+        <ul className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          {highlights.map((h) => (
+            <li key={h.title} className="overflow-hidden rounded-3xl bg-white shadow-[0_8px_30px_rgba(15,43,76,0.1)]">
+              <Image src={h.photo.src} alt={h.photo.alt} width={h.photo.width} height={h.photo.height} sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw" className="aspect-[4/3] w-full object-cover" />
+              <div className="p-5">
                 <h3 className="text-xl font-extrabold">{h.title}</h3>
                 <p className="mt-1 text-[0.95rem] leading-relaxed text-navy-700">{h.text}</p>
               </div>
@@ -76,10 +76,10 @@ export default function HomePage() {
       </section>
 
       <section aria-labelledby="welcome" className="container-page mt-24 grid items-center gap-12 lg:grid-cols-2">
-        <div className="relative mx-auto h-80 w-full max-w-md">
-          <Snapshot photo={photos.friends5} tilt={-6} className="absolute left-0 top-6 w-52" />
-          <Snapshot photo={photos.swim1} tilt={5} className="absolute right-4 top-0 w-40" />
-          <Snapshot photo={photos.challah2} tilt={-2} className="absolute bottom-0 left-1/3 w-44" />
+        <div className="relative mx-auto h-96 w-full max-w-lg sm:h-[28rem]">
+          <Snapshot photo={photos.friends5} tilt={-6} className="absolute left-0 top-6 w-60 sm:w-72" />
+          <Snapshot photo={photos.swim1} tilt={5} className="absolute right-0 top-0 w-48 sm:w-60" />
+          <Snapshot photo={photos.waterpark3} tilt={-2} className="absolute bottom-0 left-1/4 w-56 sm:w-64" />
         </div>
         <div>
           <p className="eyebrow">Welcome</p>

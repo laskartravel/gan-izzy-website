@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
+import hoopTall from "../../../public/photos/hoop-tall.jpg";
 import { PageHero } from "@/components/page-hero";
 import { Snapshot } from "@/components/snapshot";
 import { activities, divisions, trips } from "@/data/content";
@@ -89,10 +91,7 @@ export default function CampExperiencePage() {
               <p>Campers learn fundamentals through age-appropriate drills and games. We focus on effort, improvement, and enjoying the game, not just winning. Activities are adjusted by age group so younger campers feel successful and older campers stay challenged.</p>
             </div>
           </div>
-          <div className="grid grid-cols-2 gap-4 self-center">
-            <Snapshot photo={photos.volleyball2} tilt={-2} />
-            <Snapshot photo={photos.sports} tilt={3} />
-          </div>
+          <Image src={hoopTall} alt="A basketball hoop against a blue sky, with campers shooting baskets below" sizes="(min-width: 1024px) 35vw, 100vw" placeholder="blur" className="mx-auto h-[30rem] w-full max-w-md self-center rounded-[2rem] object-cover shadow-xl" />
         </div>
       </section>
 
