@@ -1,6 +1,6 @@
 import { expect, test } from "@playwright/test";
 
-const pages = ["/", "/about", "/camp-experience", "/camp-experience/mini-gan-izzy", "/winter-camp", "/parents", "/parents/faq", "/photos", "/photos/summer-day-camp-2026", "/work-at-camp", "/contact", "/privacy"];
+const pages = ["/", "/about", "/camp-experience", "/camp-experience/mini-gan-izzy", "/winter-camp", "/parents", "/parents/faq", "/photos", "/photos/summer-day-camp-2026", "/work-at-camp", "/scholarships", "/contact", "/privacy"];
 const portal = "https://gan-izzy-portal.vercel.app";
 
 for (const path of pages) {

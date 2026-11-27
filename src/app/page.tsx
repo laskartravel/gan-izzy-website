@@ -19,9 +19,9 @@ const quickFacts = [
 // Shown with large photos, so only activities with a sharp camp photo (the rest are on Camp Experience).
 const highlights = [
   { ...activities[1], photo: photos.swim2 },
-  { ...activities[2], photo: photos.tripGroup1 },
-  { ...activities[0], photo: photos.volleyball2 },
-  { ...activities[7], photo: photos.challah2 },
+  { ...activities[2], photo: photos.tripGroup3 },
+  { ...activities[0], photo: photos.ballGame },
+  { ...activities[8], photo: photos.challah2 },
 ];
 
 export default function HomePage() {
@@ -115,7 +115,7 @@ export default function HomePage() {
         <ul className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {[
             { href: "/parents#dates-rates", title: "Dates & rates", text: "Sessions, weekly options, the early bird discount and payment plans." },
-            { href: "/parents#transportation", title: "Busing & care", text: "General pickup, door-to-door busing, pre-care and after-care." },
+            { href: "/parents#transportation", title: "Busing, Pre-Care and After-Care", text: "General pickup, door-to-door busing, pre-care and after-care." },
             { href: "/parents/faq", title: "Questions", text: "Lunch, T-shirts, what to bring, pickups and more." },
             { href: "/contact#tour", title: "Visit camp", text: "Schedule a tour and see the camp for yourself." },
           ].map((c) => (

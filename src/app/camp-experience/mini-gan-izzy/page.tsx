@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { PageHero } from "@/components/page-hero";
+import { pagePhotos } from "@/data/page-photos";
 import { photos } from "@/data/photos";
 import { site } from "@/site.config";
 
@@ -13,7 +14,7 @@ export const metadata: Metadata = {
 export default function MiniGanIzzyPage() {
   return (
     <>
-      <PageHero eyebrow="Preschool division · ages 3 & 4" title="Mini Gan Izzy: big smiles start small!">
+      <PageHero photo={pagePhotos.mini.photo} photoAlt={pagePhotos.mini.alt} eyebrow="Preschool division · ages 3 & 4" title="Mini Gan Izzy: big smiles start small!">
         <p>A warm, nurturing, and exciting introduction to camp life for children ages 3 &amp; 4 years old (must be potty trained).</p>
       </PageHero>
       <section className="container-page mt-16 grid gap-10 lg:grid-cols-[1.5fr_1fr]">

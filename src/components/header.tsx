@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
-import { nav } from "@/data/nav";
+import { moreNav, nav } from "@/data/nav";
 import { phoneHref, site } from "@/site.config";
 import { Wordmark } from "./wordmark";
 
@@ -13,6 +13,8 @@ export function Header() {
   const [open, setOpen] = useState(false);
   const path = usePathname();
   useEffect(() => setOpen(false), [path]); // close the phone menu after choosing a page
+  // The menu item for this page: the longest one the address starts with (Mini Gan Izzy, not Camp Experience).
+  const activeHref = nav.filter((n) => path === n.href || path.startsWith(`${n.href}/`)).sort((a, b) => b.href.length - a.href.length)[0]?.href;
 
   return (
     <header className="sticky top-0 z-40 bg-white/95 shadow-sm backdrop-blur">
@@ -27,7 +29,7 @@ export function Header() {
               <li key={item.href}>
                 <Link
                   href={item.href}
-                  aria-current={path.startsWith(item.href) ? "page" : undefined}
+                  aria-current={item.href === activeHref ? "page" : undefined}
                   className="whitespace-nowrap rounded-full px-3 py-2 font-display text-[1.05rem] font-semibold text-navy-800 hover:bg-sky-50 aria-[current=page]:bg-sky-100"
                 >
                   {item.label}
@@ -61,7 +63,7 @@ export function Header() {
       {open && (
         <nav id="phone-menu" aria-label="Main menu" className="border-t border-sky-100 bg-white xl:hidden">
           <ul className="container-page py-3">
-            {nav.map((item) => (
+            {[...nav, ...moreNav].map((item) => (
               <li key={item.href}>
                 <Link href={item.href} className="block rounded-xl px-3 py-3 font-display text-lg font-semibold hover:bg-sky-50">
                   {item.label}

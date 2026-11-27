@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import hoopTall from "../../../public/photos/hoop-tall.jpg";
+import footballDrills from "../../../public/photos/football-drills.jpg";
 import { PageHero } from "@/components/page-hero";
+import { pagePhotos } from "@/data/page-photos";
 import { Snapshot } from "@/components/snapshot";
 import { activities, divisions, trips } from "@/data/content";
 import { photos } from "@/data/photos";
-import { schedules2026 } from "@/data/downloads";
+import { mainSchedules, miniSchedules } from "@/data/downloads";
 
 export const metadata: Metadata = {
   title: "Camp Experience",
@@ -14,14 +15,32 @@ export const metadata: Metadata = {
   alternates: { canonical: "/camp-experience" },
 };
 
-const activityPhotos = [photos.volleyball1, photos.swim1, photos.waterpark1, photos.challah2, photos.reptile1, photos.friends4, photos.crafts, photos.friends3];
+const activityPhotos = [photos.ballGame, photos.swim1, photos.waterpark1, photos.challah2, photos.reptile1, photos.friends4, photos.crafts, photos.waterpark3, photos.challah1];
 
 export default function CampExperiencePage() {
   return (
     <>
-      <PageHero eyebrow="Camp experience" title="There’s never a dull moment at Gan Izzy">
+      <PageHero photo={pagePhotos.campExperience.photo} photoAlt={pagePhotos.campExperience.alt} eyebrow="Camp experience" title="There’s never a dull moment at Gan Izzy">
         <p>A range of exciting activities, field trips, swimming, sports, crafts, and workshops, all in a warm and caring environment.</p>
       </PageHero>
+
+      <section id="schedules" aria-labelledby="schedules-title" className="container-page mt-16">
+        <div className="rounded-[2.5rem] bg-sky-50 p-8 sm:p-10">
+          <p className="eyebrow">Weekly schedules</p>
+          <h2 id="schedules-title" className="section-title">Summer schedules</h2>
+          <p className="mt-3 max-w-2xl text-lg text-navy-700">Take a look at last summer’s schedules to get a feel for what your child can look forward to at Gan Izzy.</p>
+          <div className="mt-6 grid gap-6 md:grid-cols-2">
+            {[{ title: "Main Camp", list: mainSchedules }, { title: "Mini Gan Izzy (Ages 3–4)", list: miniSchedules }].map((g) => (
+              <div key={g.title}>
+                <h3 className="text-xl font-extrabold">{g.title}</h3>
+                <ul className="mt-3 flex flex-wrap gap-2">
+                  {g.list.map((s) => <li key={s.href}><a href={s.href} className="btn-outline px-4 py-2 text-sm">{s.label}</a></li>)}
+                </ul>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
 
       <section id="activities" aria-labelledby="activities-title" className="container-page mt-16">
         <p className="eyebrow">Activities &amp; adventures</p>
@@ -91,20 +110,10 @@ export default function CampExperiencePage() {
               <p>Campers learn fundamentals through age-appropriate drills and games. We focus on effort, improvement, and enjoying the game, not just winning. Activities are adjusted by age group so younger campers feel successful and older campers stay challenged.</p>
             </div>
           </div>
-          <Image src={hoopTall} alt="A basketball hoop against a blue sky, with campers shooting baskets below" sizes="(min-width: 1024px) 35vw, 100vw" placeholder="blur" className="mx-auto h-[30rem] w-full max-w-md self-center rounded-[2rem] object-cover shadow-xl" />
+          <Image src={footballDrills} alt="Boys in Camp Gan Izzy shirts running ball drills together" sizes="(min-width: 1024px) 40vw, 100vw" placeholder="blur" className="w-full self-center rounded-[2rem] object-cover shadow-xl" />
         </div>
       </section>
 
-      <section id="schedules" aria-labelledby="schedules-title" className="container-page mt-20">
-        <p className="eyebrow">Weekly schedules</p>
-        <h2 id="schedules-title" className="section-title">Summer 2026 schedules</h2>
-        <p className="mt-3 max-w-2xl text-lg text-navy-700">Get a taste of the trips, activities and workshops from last summer. Each schedule opens as a PDF.</p>
-        <ul className="mt-6 flex flex-wrap gap-3">
-          {schedules2026.map((s) => (
-            <li key={s.href}><a href={s.href} className="btn-outline">{s.label}</a></li>
-          ))}
-        </ul>
-      </section>
     </>
   );
 }

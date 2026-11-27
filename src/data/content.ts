@@ -19,12 +19,13 @@ export const activities = [
   { title: "Exciting Workshops!", text: "Cool Science, Balloon Art, Circus Fun, Duct Tape, Carnivals, Reptile Presentation, amazing shows and more!" },
   { title: "Lights, Camera, Action!", text: "Comedy skits, talent shows, and auction days are just a few programs which challenge the children to develop their innate talents." },
   { title: "Skills and Thrills!", text: "Innovative arts and crafts counselors teach the children to be creative and imaginative." },
+  { title: "Overnight Camping!", text: "Older campers join a fun overnight at a campsite, with a bonfire, sleeping in tents under the stars, boating and more." },
   { title: "Jewish Pride Alive and Well!", text: "Exciting activities, stories, games, contests and Friday Shabbat parties are all part of the unique Camp Gan Izzy experience." },
 ];
 
 // "Activities & Adventures": the trip list, as written.
 export const trips = [
-  "Six Flags Great Adventure", "Bounce U", "The Franklin Institute", "Altitude", "Urban Air", "The Funplex & The Splashplex",
+  "Six Flags Great Adventure", "Dorney Park", "Bounce U", "The Franklin Institute", "Altitude", "Urban Air", "The Funplex & The Splashplex",
   "Laser Tag", "Bowling", "Clementon Park & Splash World", "Big Kahuna's", "Crayola Factory", "Diggerland", "Nex Level Arena",
   "Amusement Parks", "Museums",
 ];

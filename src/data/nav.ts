@@ -2,8 +2,15 @@
 export const nav = [
   { href: "/about", label: "About" },
   { href: "/camp-experience", label: "Camp Experience" },
+  { href: "/camp-experience/mini-gan-izzy", label: "Mini Gan Izzy (Ages 3–4)" },
   { href: "/parents", label: "Parents" },
   { href: "/photos", label: "Photos & Videos" },
-  { href: "/work-at-camp", label: "Work at Camp" },
   { href: "/contact", label: "Contact" },
+];
+
+// Less prominent pages: in the footer (and the phone menu), not the top menu.
+export const moreNav = [
+  { href: "/scholarships", label: "Scholarships & Donations" },
+  { href: "/work-at-camp", label: "CITs & Work at Camp" },
+  { href: "/winter-camp", label: "Winter Day Camp" },
 ];

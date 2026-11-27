@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { PageHero } from "@/components/page-hero";
+import { pagePhotos } from "@/data/page-photos";
 import { faqs } from "@/data/content";
 import { phoneDisplay, phoneHref } from "@/site.config";
 
@@ -13,7 +14,7 @@ export const metadata: Metadata = {
 export default function FaqPage() {
   return (
     <>
-      <PageHero eyebrow="Parents" title="Frequently asked questions" />
+      <PageHero photo={pagePhotos.faq.photo} photoAlt={pagePhotos.faq.alt} eyebrow="Parents" title="Frequently asked questions" />
       <section className="container-page mt-12 max-w-3xl">
         <ul className="space-y-3">
           {faqs.map((f) => (

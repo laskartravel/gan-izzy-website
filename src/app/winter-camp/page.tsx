@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { PageHero } from "@/components/page-hero";
+import { pagePhotos } from "@/data/page-photos";
 import { winter } from "@/data/season";
 import { addressLine, phoneDisplay, phoneHref, site } from "@/site.config";
 
@@ -20,7 +21,7 @@ export default function WinterCampPage() {
   ];
   return (
     <>
-      <PageHero eyebrow="Year-round fun" title={`${winter.name}: three days, three amazing adventures`}>
+      <PageHero photo={pagePhotos.winter.photo} photoAlt={pagePhotos.winter.alt} eyebrow="Year-round fun" title={`${winter.name}: three days, three amazing adventures`}>
         <p>Adventure, friendships, and Gan Izzy spirit, all winter long!</p>
       </PageHero>
       <section className="container-page mt-16">

@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { PageHero } from "@/components/page-hero";
+import { pagePhotos } from "@/data/page-photos";
 import { whenToCall } from "@/data/content";
-import { downloads } from "@/data/downloads";
+import { downloads, showDownloads } from "@/data/downloads";
 import { season } from "@/data/season";
 import { phoneDisplay, phoneHref, site } from "@/site.config";
 
@@ -13,14 +14,14 @@ export const metadata: Metadata = {
 };
 
 const sections = [
-  ["register", "Registration"], ["dates-rates", "Dates & rates"], ["transportation", "Busing & care"], ["payments", "Payments"],
-  ["scholarships", "Scholarships"], ["refer", "Refer a friend"], ["communication", "Communication"], ["downloads", "Forms & downloads"], ["tax-id", "Tax ID"],
+  ["register", "Registration"], ["dates-rates", "Dates & rates"], ["transportation", "Busing, pre-care & after-care"], ["payments", "Payments"],
+  ["scholarships", "Scholarships & donations"], ["refer", "Refer a friend"], ["communication", "Communication"], ["tax-id", "Tax ID"],
 ];
 
 export default function ParentsPage() {
   return (
     <>
-      <PageHero eyebrow="Parents place" title="Everything you need for a great summer">
+      <PageHero photo={pagePhotos.parents.photo} photoAlt={pagePhotos.parents.alt} eyebrow="Parents place" title="Everything you need for a great summer">
         <p>Dates, rates, busing, forms and who to call. Still have a question? See the <Link href="/parents/faq" className="underline">frequently asked questions</Link>.</p>
       </PageHero>
 
@@ -111,16 +112,13 @@ export default function ParentsPage() {
         <p className="mt-4 text-navy-700">Payments are made in the <a href={site.links.parentLogin} className="link">parent portal</a>.</p>
       </section>
 
-      <section id="scholarships" aria-labelledby="scholarships-title" className="container-page mt-16 grid gap-6 md:grid-cols-2">
-        <div className="card">
-          <h2 id="scholarships-title" className="text-2xl font-extrabold">Scholarships</h2>
-          <p className="mt-2 text-navy-700">The scholarship fund of the Jewish Federation of Greater Philadelphia enables dozens of children to experience the summer of a lifetime at Gan Izzy Day Camp. If you need help with tuition, register using Rate B and then fill out a scholarship application.</p>
-          <a href={site.links.scholarshipApplication} className="btn-navy mt-5">Scholarship application</a>
-        </div>
-        <div className="card">
-          <h2 className="text-2xl font-extrabold">Give a child a summer</h2>
-          <p className="mt-2 text-navy-700">No child should be denied the best camp experience! Join us in the great mitzvah of helping our local Jewish community children attend Gan Izzy Day Camp.</p>
-          <a href={site.links.scholarshipDonation} className="btn-outline mt-5">Donate to the scholarship fund</a>
+      <section id="scholarships" aria-labelledby="scholarships-title" className="container-page mt-16">
+        <div className="card flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+          <div>
+            <h2 id="scholarships-title" className="text-2xl font-extrabold">Scholarships &amp; donations</h2>
+            <p className="mt-2 text-navy-700">Need help with tuition, or want to help another family? Everything is on one page.</p>
+          </div>
+          <Link href="/scholarships" className="btn-navy shrink-0">Scholarships &amp; Donations</Link>
         </div>
       </section>
 
@@ -152,14 +150,17 @@ export default function ParentsPage() {
         </div>
       </section>
 
-      <section id="downloads" aria-labelledby="downloads-title" className="container-page mt-16 grid gap-6 lg:grid-cols-2">
-        <div className="card">
-          <h2 id="downloads-title" className="text-2xl font-extrabold">Forms &amp; downloads</h2>
-          <ul className="mt-3 space-y-2">{downloads.map((d) => <li key={d.href}><a href={d.href} className="link">{d.label}</a></li>)}</ul>
-          <p className="mt-4 text-navy-700">Camp T-shirts ($12 each; required on trip days, we recommend at least two) and swim shirts ($25, optional) are ordered before camp.</p>
-        </div>
+      <section id="downloads" aria-labelledby="tax-title" className={`container-page mt-16 grid gap-6 ${showDownloads ? "lg:grid-cols-2" : ""}`}>
+        {/* Hidden for now at the camp's request (showDownloads in src/data/downloads.ts). */}
+        {showDownloads && (
+          <div className="card">
+            <h2 className="text-2xl font-extrabold">Forms &amp; downloads</h2>
+            <ul className="mt-3 space-y-2">{downloads.map((d) => <li key={d.href}><a href={d.href} className="link">{d.label}</a></li>)}</ul>
+            <p className="mt-4 text-navy-700">Camp T-shirts ($12 each; required on trip days, we recommend at least two) and swim shirts ($25, optional) are ordered before camp.</p>
+          </div>
+        )}
         <div id="tax-id" className="card">
-          <h2 className="text-2xl font-extrabold">Tax ID number</h2>
+          <h2 id="tax-title" className="text-2xl font-extrabold">Tax ID number</h2>
           <p className="mt-2 font-display text-3xl font-extrabold tracking-wide">{site.taxId}</p>
           <p className="mt-2 text-navy-700">Gan Izzy Day Camp is a 501(c)(3) nonprofit organization. Donations are tax-deductible.</p>
         </div>

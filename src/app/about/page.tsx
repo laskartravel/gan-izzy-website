@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import courtTall from "../../../public/photos/court-tall.jpg";
+import courtsWide from "../../../public/photos/courts-wide.jpg";
 import { PageHero } from "@/components/page-hero";
+import { pagePhotos } from "@/data/page-photos";
 import { Snapshot } from "@/components/snapshot";
 import { testimonials } from "@/data/content";
 import { photos } from "@/data/photos";
@@ -17,7 +18,7 @@ export const metadata: Metadata = {
 export default function AboutPage() {
   return (
     <>
-      <PageHero eyebrow="About our camp" title="A day camp for Jewish children, celebrating our traditions">
+      <PageHero photo={pagePhotos.about.photo} photoAlt={pagePhotos.about.alt} eyebrow="About our camp" title="A day camp for Jewish children, celebrating our traditions">
         <p>Gan Izzy Day Camp is part of the largest and fastest growing network of Jewish day camps in the world.</p>
       </PageHero>
 
@@ -71,7 +72,7 @@ export default function AboutPage() {
             <p>The full size indoor swimming pool we use boasts diving boards, and swimming is monitored by trained and licensed aquatics professionals.</p>
           </div>
         </div>
-        <Image src={courtTall} alt="The outdoor basketball court with the Gan Izzy logo painted on it, campers playing volleyball beyond" sizes="(min-width: 1024px) 40vw, 100vw" placeholder="blur" className="mx-auto h-[32rem] w-full max-w-lg rounded-[2rem] object-cover shadow-xl" />
+        <Image src={courtsWide} alt="The full outdoor basketball courts with the Gan Izzy logo painted on the court, and the fields beyond" sizes="(min-width: 1024px) 50vw, 100vw" placeholder="blur" className="w-full rounded-[2rem] object-cover shadow-xl" />
       </section>
 
       <section id="families" aria-labelledby="families-title" className="mt-20 bg-sky-50 py-16">

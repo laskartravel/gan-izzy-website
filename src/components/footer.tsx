@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { nav } from "@/data/nav";
+import { moreNav, nav } from "@/data/nav";
 import { addressLine, phoneDisplay, phoneHref, site } from "@/site.config";
 import { Wordmark } from "./wordmark";
 
@@ -27,10 +27,9 @@ export function Footer() {
         <nav aria-label="Footer">
           <h2 className="font-display text-lg font-bold text-white">Explore</h2>
           <ul className="mt-3 space-y-2">
-            {nav.map((item) => (
+            {[...nav, ...moreNav].map((item) => (
               <li key={item.href}><Link href={item.href} className="hover:text-white hover:underline">{item.label}</Link></li>
             ))}
-            <li><Link href="/winter-camp" className="hover:text-white hover:underline">Winter Day Camp</Link></li>
           </ul>
         </nav>
 
@@ -40,6 +39,7 @@ export function Footer() {
             <li><a href={site.links.register} className="hover:text-white hover:underline">Register Now</a></li>
             <li><a href={site.links.parentLogin} className="hover:text-white hover:underline">Parent Login</a></li>
             <li><a href={site.links.staffApplication} className="hover:text-white hover:underline">Staff Applications</a></li>
+            <li><Link href="/work-at-camp" className="hover:text-white hover:underline">CITs &amp; Work at Camp</Link></li>
             <li><a href={site.links.staffLogin} className="hover:text-white hover:underline">Staff Login</a></li>
           </ul>
         </div>

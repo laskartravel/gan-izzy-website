@@ -1,5 +1,21 @@
-// The colored band at the top of every inner page.
-export function PageHero({ eyebrow, title, children }: { eyebrow: string; title: string; children?: React.ReactNode }) {
+import Image, { type StaticImageData } from "next/image";
+
+// The top of every inner page. With a photo (the main pages): a large, full-width camp photo with
+// the title on top, like the home page. Without one: a colored band.
+export function PageHero({ eyebrow, title, photo, photoAlt, children }: { eyebrow: string; title: string; photo?: StaticImageData; photoAlt?: string; children?: React.ReactNode }) {
+  if (photo) {
+    return (
+      <div className="relative h-[26rem] overflow-hidden bg-navy-900 text-white sm:h-[30rem] lg:h-[34rem]">
+        <Image src={photo} alt={photoAlt ?? ""} fill priority sizes="100vw" placeholder="blur" className="object-cover object-[center_30%]" />
+        <div aria-hidden className="absolute inset-0 bg-gradient-to-r from-navy-900/80 via-navy-900/45 to-navy-900/10" />
+        <div className="container-page relative flex h-full flex-col justify-end pb-12 sm:pb-16">
+          <p className="font-display text-sm font-bold uppercase tracking-widest text-sun-300 drop-shadow">{eyebrow}</p>
+          <h1 className="mt-2 max-w-3xl text-4xl font-extrabold leading-tight text-white drop-shadow sm:text-5xl lg:text-6xl">{title}</h1>
+          {children && <div className="mt-4 max-w-2xl text-xl font-semibold leading-relaxed text-white drop-shadow">{children}</div>}
+        </div>
+      </div>
+    );
+  }
   return (
     <div className="relative overflow-hidden bg-sky-500 text-white">
       <div aria-hidden className="absolute -right-24 -top-24 h-48 w-48 sm:h-72 sm:w-72 rounded-full bg-sun-400/90" />

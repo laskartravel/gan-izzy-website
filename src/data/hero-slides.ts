@@ -3,7 +3,8 @@ import basketballCourt from "../../public/slides/basketball-court.jpg";
 import fieldGames from "../../public/slides/field-games.jpg";
 import lazyRiverBoys from "../../public/slides/lazy-river-boys.jpg";
 import poolGirls from "../../public/slides/pool-girls.jpg";
-import rideBoys from "../../public/slides/ride-boys.jpg";
+import ballGameBoys from "../../public/slides/ball-game-boys.jpg";
+import footballDrills from "../../public/slides/football-drills.jpg";
 import trampolineGirls from "../../public/slides/trampoline-girls.jpg";
 import tripGirls from "../../public/slides/trip-girls.jpg";
 
@@ -13,11 +14,12 @@ import tripGirls from "../../public/slides/trip-girls.jpg";
 export type Slide = { image: StaticImageData; alt: string };
 
 export const heroSlides: Slide[] = [
-  { image: basketballCourt, alt: "The outdoor basketball court on a sunny day" },
+  { image: ballGameBoys, alt: "Boys in Camp Gan Izzy shirts playing a ball game together" },
   { image: tripGirls, alt: "Girls in Camp Gan Izzy shirts giving a thumbs up at an amusement park" },
   { image: lazyRiverBoys, alt: "Boys in camp shirts floating on tubes in a lazy river" },
   { image: fieldGames, alt: "Boys playing ball on the big grass field" },
   { image: trampolineGirls, alt: "Four girls in Camp Gan Izzy shirts at a trampoline park" },
-  { image: rideBoys, alt: "Two boys in camp shirts on an amusement park ride" },
+  { image: footballDrills, alt: "Boys in Camp Gan Izzy shirts running ball drills together" },
+  { image: basketballCourt, alt: "The outdoor basketball court on a sunny day" },
   { image: poolGirls, alt: "Four girls in camp T-shirts smiling in the pool" },
 ];

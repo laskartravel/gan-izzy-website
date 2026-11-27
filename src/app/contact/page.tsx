@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { InquiryForm } from "@/components/inquiry-form";
 import { PageHero } from "@/components/page-hero";
+import { pagePhotos } from "@/data/page-photos";
 import { Snapshot } from "@/components/snapshot";
 import { photos } from "@/data/photos";
 import { addressLine, phoneDisplay, phoneHref, site } from "@/site.config";
@@ -16,7 +17,7 @@ export default function ContactPage() {
   const mapQuery = encodeURIComponent(`${site.building}, ${addressLine}`);
   return (
     <>
-      <PageHero eyebrow="Contact us" title="We’d love to hear from you">
+      <PageHero photo={pagePhotos.contact.photo} photoAlt={pagePhotos.contact.alt} eyebrow="Contact us" title="We’d love to hear from you">
         <p>Questions, concerns or suggestions? Call, email, or send a message below.</p>
       </PageHero>
       <section className="container-page mt-12 grid gap-8 lg:grid-cols-[1fr_1.5fr]">

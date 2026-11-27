@@ -39,4 +39,6 @@ export const photos = {
   miniPlayground: p("mini-playground", "A smiling Mini Gan Izzy girl on the playground", 900, 1200),
   miniPizzaGirl: p("mini-pizza-girl", "A Mini Gan Izzy girl with the pizza she made", 900, 1200),
   miniCake: p("mini-cake", "A Mini Gan Izzy boy in a paper crown with a cake", 900, 1200),
+  ballGame: p("ball-game", "Boys in Camp Gan Izzy shirts playing a ball game together", 900, 675),
+  footballDrills: p("football-drills", "Boys in Camp Gan Izzy shirts running ball drills together", 900, 813),
 };

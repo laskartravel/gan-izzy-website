@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import { PageHero } from "@/components/page-hero";
+import { pagePhotos } from "@/data/page-photos";
 import { Snapshot } from "@/components/snapshot";
 import { photos } from "@/data/photos";
 import { phoneDisplay, phoneHref, site } from "@/site.config";
 
 export const metadata: Metadata = {
-  title: "Work at Camp",
+  title: "CITs & Work at Camp",
   description: "Apply to be a counselor at Gan Izzy Day Camp of Bucks County, or join the Counselor in Training (CIT) program for girls finishing 7th and 8th grade.",
   alternates: { canonical: "/work-at-camp" },
 };
@@ -21,7 +22,7 @@ const whyCit = [
 export default function WorkAtCampPage() {
   return (
     <>
-      <PageHero eyebrow="Work at camp" title="Apply now for an experience of a lifetime!">
+      <PageHero photo={pagePhotos.work.photo} photoAlt={pagePhotos.work.alt} eyebrow="CITs & work at camp" title="Apply now for an experience of a lifetime!">
         <p>Join an exceptional staff team creating a safe, fun, and uplifting summer, filled with Jewish pride.</p>
       </PageHero>
 
