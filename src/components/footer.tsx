@@ -6,10 +6,10 @@ import { Wordmark } from "./wordmark";
 export function Footer() {
   const year = new Date().getFullYear();
   return (
-    <footer className="mt-24 bg-navy-900 text-sky-100">
+    <footer className="mt-24 bg-sky-500 text-white">
       <div className="container-page grid gap-10 py-14 md:grid-cols-[1.4fr_1fr_1fr]">
         <div>
-          <Wordmark large />
+          <Wordmark large light />
           <p className="mt-4 max-w-sm leading-relaxed">
             Gan Izzy summer day camp of Bucks County offers a range of exciting activities, field trips, swimming, sports, crafts, and workshops all in a warm and caring environment.
           </p>
@@ -44,7 +44,7 @@ export function Footer() {
           </ul>
         </div>
       </div>
-      <div className="border-t border-white/10">
+      <div className="border-t border-white/30">
         <div className="container-page flex flex-col gap-2 py-5 text-sm sm:flex-row sm:justify-between">
           <p>© {year} {site.longName}. A 501(c)(3) nonprofit organization.</p>
           <p className="flex gap-4">

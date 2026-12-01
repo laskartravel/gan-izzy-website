@@ -19,26 +19,19 @@ const quickFacts = [
 // Shown with large photos, so only activities with a sharp camp photo (the rest are on Camp Experience).
 const highlights = [
   { ...activities[1], photo: photos.swim2 },
-  { ...activities[2], photo: photos.tripGroup3 },
-  { ...activities[0], photo: photos.ballGame },
-  { ...activities[8], photo: photos.challah2 },
+  { ...activities[2], photo: photos.waterparkBoys },
+  { ...activities[0], photo: photos.fieldGames },
+  { ...activities[8], photo: photos.challahGroup },
 ];
 
 export default function HomePage() {
   return (
     <>
       {heroSlides.length >= 2 ? <SlidesHero /> : <Hero />}
-      <section aria-labelledby="next-up" className="container-page relative z-10 -mt-10 grid gap-5 lg:grid-cols-[1fr_1.2fr]">
+      <section aria-labelledby="next-up" className="container-page relative z-10 -mt-10 grid gap-5 md:grid-cols-2">
         <h2 id="next-up" className="sr-only">Coming up</h2>
-        <Countdown label={site.countdown.label} startsAt={site.countdown.startsAt} />
-        <div className="card flex flex-col justify-between gap-4 sm:flex-row sm:items-center">
-          <div>
-            <p className="eyebrow">Winter Day Camp</p>
-            <p className="mt-1 font-display text-2xl font-extrabold">{winter.dates}</p>
-            <p className="mt-1 text-navy-700">Three days, three trips: ClimbZone, The Funplex and FunCity. {winter.ages}.</p>
-          </div>
-          <Link href="/winter-camp" className="btn-navy shrink-0">Winter camp details</Link>
-        </div>
+        <Countdown {...site.countdowns.winter} tone="sky" link={{ href: "/winter-camp", text: `${winter.dates}: winter camp details` }} />
+        <Countdown {...site.countdowns.summer} tone="sun" link={{ href: "/parents#dates-rates", text: "Dates & rates" }} />
       </section>
 
       <section aria-labelledby="days" className="container-page mt-24">
@@ -55,7 +48,7 @@ export default function HomePage() {
             </li>
           ))}
         </ul>
-        <p className="mt-8"><Link href="/camp-experience" className="link">See the full camp experience</Link></p>
+        <p className="mt-8"><Link href="/camp-experience" className="btn-sun px-7 py-3 text-lg">See the full camp experience →</Link></p>
       </section>
 
       <section aria-labelledby="groups" className="mt-24 bg-sky-50 py-20">
@@ -71,7 +64,7 @@ export default function HomePage() {
               </li>
             ))}
           </ul>
-          <p className="mt-8"><Link href="/camp-experience#divisions" className="link">About each division</Link></p>
+          <p className="mt-8"><Link href="/camp-experience#divisions" className="btn-sun px-7 py-3 text-lg">About each division →</Link></p>
         </div>
       </section>
 
@@ -92,16 +85,16 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section aria-labelledby="parents-say" className="mt-24 bg-navy-800 py-20 text-white">
+      <section aria-labelledby="parents-say" className="mt-24 bg-sun-300/60 py-20">
         <div className="container-page">
-          <p className="font-display text-sm font-bold uppercase tracking-widest text-sun-300">From our parents</p>
-          <h2 id="parents-say" className="section-title text-white">What families tell us</h2>
+          <p className="font-display text-sm font-bold uppercase tracking-widest text-sky-700">From our parents</p>
+          <h2 id="parents-say" className="section-title">What families tell us</h2>
           <ul className="mt-10 grid gap-6 md:grid-cols-3">
             {testimonials.slice(0, 3).map((t) => (
               <li key={t.by}>
-                <figure className="h-full rounded-3xl bg-white/10 p-6">
-                  <blockquote className="leading-relaxed text-sky-50">“{t.quote}”</blockquote>
-                  <figcaption className="mt-4 font-display font-bold text-sun-300">— {t.by}, Gan Izzy parent</figcaption>
+                <figure className="h-full rounded-3xl bg-white p-6 shadow-md">
+                  <blockquote className="leading-relaxed text-navy-800">“{t.quote}”</blockquote>
+                  <figcaption className="mt-4 font-display font-bold text-sky-700">— {t.by}, Gan Izzy parent</figcaption>
                 </figure>
               </li>
             ))}

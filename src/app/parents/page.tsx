@@ -32,7 +32,7 @@ export default function ParentsPage() {
       </nav>
 
       <section id="register" aria-labelledby="register-title" className="container-page mt-12">
-        <div className="card grid gap-6 bg-navy-800 text-white md:grid-cols-[1.5fr_1fr] md:items-center">
+        <div className="card grid gap-6 bg-sky-500 text-white md:grid-cols-[1.5fr_1fr] md:items-center">
           <div>
             <h2 id="register-title" className="text-3xl font-extrabold text-white">Registration is online</h2>
             <p className="mt-2 leading-relaxed text-sky-100">Register your campers, fill in their forms and pay through the Gan Izzy parent portal.</p>

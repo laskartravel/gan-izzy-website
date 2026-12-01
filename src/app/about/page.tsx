@@ -42,7 +42,7 @@ export default function AboutPage() {
       </section>
 
       <section id="mission" aria-labelledby="mission-title" className="container-page mt-20">
-        <div className="rounded-[2.5rem] bg-navy-800 p-8 text-white sm:p-12">
+        <div className="rounded-[2.5rem] bg-sky-500 p-8 text-white sm:p-12">
           <p className="font-display text-sm font-bold uppercase tracking-widest text-sun-300">Mission statement</p>
           <h2 id="mission-title" className="sr-only">Mission statement</h2>
           <p className="mt-3 max-w-4xl font-display text-2xl font-semibold leading-snug sm:text-3xl">

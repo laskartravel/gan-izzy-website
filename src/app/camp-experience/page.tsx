@@ -78,7 +78,7 @@ export default function CampExperiencePage() {
               <h3 className="text-2xl font-extrabold">{d.name}</h3>
               <p className="mt-1 font-bold text-sky-700">{d.group}</p>
               <p className="mt-3 leading-relaxed text-navy-700">{d.text}</p>
-              {d.name === "Mini Gan Izzy" && <Link href="/camp-experience/mini-gan-izzy" className="link mt-4 inline-block">More about Mini Gan Izzy</Link>}
+              {d.name === "Mini Gan Izzy" && <Link href="/camp-experience/mini-gan-izzy" className="btn-sun mt-4">More about Mini Gan Izzy →</Link>}
             </li>
           ))}
         </ul>

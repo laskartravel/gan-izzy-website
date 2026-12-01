@@ -35,7 +35,7 @@ export function HeroSlider({ slides, children }: { slides: Slide[]; children: Re
           aria-hidden={i !== current}
         />
       ))}
-      <div aria-hidden className="absolute inset-0 bg-gradient-to-r from-navy-900/75 via-navy-900/35 to-transparent" />
+      <div aria-hidden className="absolute inset-0 bg-gradient-to-r from-navy-900/55 via-navy-900/15 to-transparent" />
       <div className="container-page relative flex h-full flex-col justify-center pb-20 text-white">{children}</div>
       <div className="absolute bottom-16 left-1/2 flex -translate-x-1/2 items-center gap-3">
         <button type="button" onClick={() => setPlaying(!playing)} className="rounded-full bg-white/20 px-3 py-1 text-sm font-bold text-white hover:bg-white/30">

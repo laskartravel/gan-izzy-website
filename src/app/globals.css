@@ -14,11 +14,11 @@
   .container-page { @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-10; }
   .btn { @apply inline-flex items-center justify-center rounded-full px-5 py-2.5 font-display text-base font-bold transition-colors; }
   .btn-sun { @apply btn bg-sun-400 text-navy-900 hover:bg-sun-500; }
-  .btn-navy { @apply btn bg-navy-800 text-white hover:bg-navy-700; }
+  .btn-navy { @apply btn bg-sky-600 text-white hover:bg-sky-700; }
   .btn-outline { @apply btn border-2 border-navy-800 text-navy-900 hover:bg-navy-800 hover:text-white; }
   .eyebrow { @apply font-display text-sm font-bold uppercase tracking-widest text-sky-600; }
   .section-title { @apply mt-2 text-3xl font-extrabold leading-tight sm:text-4xl; }
-  .card { @apply rounded-3xl bg-white p-6 shadow-[0_8px_30px_rgba(15,43,76,0.08)]; }
+  .card { @apply rounded-3xl border-2 border-sky-100 bg-white p-6 shadow-[0_8px_30px_rgba(23,142,224,0.10)]; }
   .prose-camp p { @apply mt-4 leading-relaxed text-navy-800; }
-  .link { @apply font-semibold text-sky-700 underline decoration-2 underline-offset-4 hover:text-navy-900; }
+  .link { @apply text-[1.08em] font-bold text-sky-700 underline decoration-2 underline-offset-4 hover:text-navy-900; }
 }

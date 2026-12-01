@@ -7,7 +7,7 @@ export function PageHero({ eyebrow, title, photo, photoAlt, children }: { eyebro
     return (
       <div className="relative h-[26rem] overflow-hidden bg-navy-900 text-white sm:h-[30rem] lg:h-[34rem]">
         <Image src={photo} alt={photoAlt ?? ""} fill priority sizes="100vw" placeholder="blur" className="object-cover object-[center_30%]" />
-        <div aria-hidden className="absolute inset-0 bg-gradient-to-r from-navy-900/80 via-navy-900/45 to-navy-900/10" />
+        <div aria-hidden className="absolute inset-0 bg-gradient-to-r from-navy-900/60 via-navy-900/20 to-transparent" />
         <div className="container-page relative flex h-full flex-col justify-end pb-12 sm:pb-16">
           <p className="font-display text-sm font-bold uppercase tracking-widest text-sun-300 drop-shadow">{eyebrow}</p>
           <h1 className="mt-2 max-w-3xl text-4xl font-extrabold leading-tight text-white drop-shadow sm:text-5xl lg:text-6xl">{title}</h1>

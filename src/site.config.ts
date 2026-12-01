@@ -37,9 +37,12 @@ export const site = {
     hebrewSchool: "http://funhebrewschool.com",
   },
 
-  // The countdown on the home page counts down to this date and disappears once it has passed.
-  // Winter Day Camp 2026 is the next confirmed date on the old site. CONFIRM: Summer 2027 dates.
-  countdown: { label: "Winter Day Camp 2026 begins", startsAt: "2026-12-28T09:00:00-05:00" },
+  // The countdowns on the home page. Each disappears once its camp has started. A camp with no date
+  // yet (null) shows "Dates coming soon". CONFIRM: the first day of Summer 2027.
+  countdowns: {
+    summer: { label: "Summer Day Camp 2027 begins", startsAt: null as string | null },
+    winter: { label: "Winter Day Camp 2026 begins", startsAt: "2026-12-28T09:00:00-05:00" as string | null },
+  },
 
   // Videos hosted with the old site (large files; they only load when someone presses play).
   videos: [

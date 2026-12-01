@@ -46,7 +46,7 @@ export default function WinterCampPage() {
           </dl>
           <p className="mt-6 rounded-2xl bg-sun-300/60 p-4"><strong>T-shirt reminder:</strong> {winter.shirt}</p>
         </div>
-        <div className="card self-start bg-navy-800 text-white">
+        <div className="card self-start bg-sky-500 text-white">
           <h2 className="text-2xl font-extrabold text-white">Register for winter camp</h2>
           <p className="mt-2 text-sky-100">Questions? Call <a href={phoneHref} className="underline">{phoneDisplay}</a> or email <a href={`mailto:${site.email}`} className="underline">{site.email}</a>.</p>
           <a href={site.links.winterRegistration} className="btn-sun mt-6 w-full">Winter camp registration</a>

@@ -15,6 +15,7 @@ export default {
       },
       fontFamily: {
         display: ["var(--font-display)", "system-ui", "sans-serif"],
+        fun: ["var(--font-fun)", "var(--font-display)", "system-ui", "sans-serif"],
         sans: ["var(--font-body)", "system-ui", "sans-serif"],
       },
     },
