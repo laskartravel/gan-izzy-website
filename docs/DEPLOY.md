@@ -39,7 +39,7 @@ PLAYWRIGHT_CHROMIUM=/path/to/chromium npm run e2e   # browser tests (or run `npx
 1. Vercel project → Settings → Domains → add `www.ganizzy.info` and `ganizzy.info` (redirect the bare domain to www).
 2. In Cloudflare DNS for ganizzy.info, point the records to Vercel as Vercel shows (CNAME `www` → `cname.vercel-dns.com`, A `@` → Vercel's IP). Set them to "DNS only" (grey cloud).
 3. Test a few old addresses (see docs/URL-MAP.md) and the forms.
-4. To undo: point the DNS records back to the old values (write them down before changing).
+6. To undo: point the DNS records back to the old values (write them down before changing).
 
 ## After launch
 Every push to the `main` branch publishes automatically. Submit `https://www.ganizzy.info/sitemap.xml` in Google Search Console.

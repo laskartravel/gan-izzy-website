@@ -59,5 +59,5 @@ test("the countdown disappears once camp has started", async ({ page }) => {
 test("sitemap and robots list the site", async ({ request }) => {
   const sitemap = await (await request.get("/sitemap.xml")).text();
   for (const path of pages) expect(sitemap).toContain(`https://www.ganizzy.info${path === "/" ? "" : path}<`);
-  expect(await (await request.get("/robots.txt")).text()).toContain("Sitemap: https://www.ganizzy.info/sitemap.xml");
+  expect(await (await request.get("/robots.txt")).text()).toContain("Disallow: /"); // until ALLOW_INDEXING=1 on the real address
 });

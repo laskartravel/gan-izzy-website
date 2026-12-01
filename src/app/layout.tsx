@@ -14,6 +14,7 @@ export const metadata: Metadata = {
   title: { default: `${site.name} | Jewish Day Camp in Newtown, Bucks County, PA`, template: `%s | ${site.name}` },
   description: "Gan Izzy Day Camp of Bucks County: a day camp for Jewish children in Newtown, PA, with swimming, sports, trips twice a week, workshops and Jewish pride.",
   alternates: { canonical: "/" },
+  robots: process.env.ALLOW_INDEXING === "1" ? undefined : { index: false, follow: false },
   openGraph: { siteName: site.longName, type: "website", locale: "en_US" },
 };
 
