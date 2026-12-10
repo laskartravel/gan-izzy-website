@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import footballDrills from "../../../public/photos/football-drills.jpg";
+import fieldRun from "../../../public/photos/field-run.jpg";
 import { PageHero } from "@/components/page-hero";
 import { pagePhotos } from "@/data/page-photos";
 import { Snapshot } from "@/components/snapshot";
@@ -110,7 +110,7 @@ export default function CampExperiencePage() {
               <p>Campers learn fundamentals through age-appropriate drills and games. We focus on effort, improvement, and enjoying the game, not just winning. Activities are adjusted by age group so younger campers feel successful and older campers stay challenged.</p>
             </div>
           </div>
-          <Image src={footballDrills} alt="Boys in Camp Gan Izzy shirts running ball drills together" sizes="(min-width: 1024px) 40vw, 100vw" placeholder="blur" className="w-full self-center rounded-[2rem] object-cover shadow-xl" />
+          <Image src={fieldRun} alt="Boys running a football play on the big grass field" sizes="(min-width: 1024px) 40vw, 100vw" placeholder="blur" className="w-full self-center rounded-[2rem] object-cover shadow-xl" />
         </div>
       </section>
 

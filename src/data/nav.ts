@@ -2,7 +2,7 @@
 export const nav = [
   { href: "/about", label: "About" },
   { href: "/camp-experience", label: "Camp Experience" },
-  { href: "/camp-experience#schedules", label: "See Our Past Schedules" },
+  { href: "/camp-experience#schedules", label: "Past Schedules" },
   { href: "/parents", label: "Parents" },
   { href: "/photos", label: "Photos & Videos" },
   { href: "/contact", label: "Contact" },
