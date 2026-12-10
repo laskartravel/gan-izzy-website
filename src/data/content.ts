@@ -13,7 +13,7 @@ export const divisions = [
 // "Activities & Adventures"
 export const activities = [
   { title: "Play Ball!", text: "Sportsmanship, confidence, and the ability to enjoy all sports, including baseball, basketball, football, kick ball, creative movement and more." },
-  { title: "Swimming!", text: "A wonderful swim program, in an indoor full size swimming pool. All aquatic activities are under careful supervision of experienced and certified Red Cross lifeguards. Safety is our primary concern." },
+  { title: "Swimming!", text: "A wonderful swim program, in a full-size swimming pool. All aquatic activities are under careful supervision of experienced and certified Red Cross lifeguards. Safety is our primary concern." },
   { title: "CGI on the Go!", text: "Gan Izzy has two “trip days” a week. Trips vary by age groups." },
   { title: "Shake and Bake!", text: "Campers learn to prepare cookies, babka, cakes, Challah, and other delicious treats… and of course, they will bring home copies of the recipes for the entire family to enjoy!" },
   { title: "Exciting Workshops!", text: "Cool Science, Balloon Art, Circus Fun, Duct Tape, Carnivals, Reptile Presentation, amazing shows and more!" },

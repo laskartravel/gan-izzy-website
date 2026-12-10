@@ -6,7 +6,7 @@ import { heroSlides } from "@/data/hero-slides";
 import { Snapshot } from "@/components/snapshot";
 import { activities, divisions, testimonials } from "@/data/content";
 import { photos } from "@/data/photos";
-import { season, winter } from "@/data/season";
+import { season } from "@/data/season";
 import { site } from "@/site.config";
 
 const quickFacts = [
@@ -28,10 +28,9 @@ export default function HomePage() {
   return (
     <>
       {heroSlides.length >= 2 ? <SlidesHero /> : <Hero />}
-      <section aria-labelledby="next-up" className="container-page relative z-10 -mt-10 grid gap-5 md:grid-cols-2">
+      <section aria-labelledby="next-up" className="container-page relative z-10 -mt-10 mx-auto max-w-3xl">
         <h2 id="next-up" className="sr-only">Coming up</h2>
-        <Countdown {...site.countdowns.winter} tone="sky" link={{ href: "/winter-camp", text: `${winter.dates}: winter camp details` }} />
-        <Countdown {...site.countdowns.summer} tone="sun" link={{ href: "/parents#dates-rates", text: "Dates & rates" }} />
+        <Countdown {...site.summerCountdown} tone="sun" link={{ href: "/parents#dates-rates", text: "Dates & rates" }} />
       </section>
 
       <section aria-labelledby="days" className="container-page mt-24">
@@ -48,7 +47,7 @@ export default function HomePage() {
             </li>
           ))}
         </ul>
-        <p className="mt-8"><Link href="/camp-experience" className="btn-sun px-7 py-3 text-lg">See the full camp experience →</Link></p>
+        <p className="mt-10 text-center"><Link href="/camp-experience" className="btn-sun px-10 py-5 text-xl shadow-lg ring-4 ring-sun-300 hover:scale-105 sm:text-2xl">See the full camp experience →</Link></p>
       </section>
 
       <section aria-labelledby="groups" className="mt-24 bg-sky-50 py-20">

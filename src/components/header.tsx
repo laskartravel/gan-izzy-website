@@ -24,13 +24,13 @@ export function Header() {
         </Link>
 
         <nav aria-label="Main" className="ml-auto hidden xl:block">
-          <ul className="flex items-center gap-1">
+          <ul className="flex items-center 2xl:gap-1">
             {nav.map((item) => (
               <li key={item.href}>
                 <Link
                   href={item.href}
                   aria-current={item.href === activeHref ? "page" : undefined}
-                  className="whitespace-nowrap rounded-full px-3 py-2 font-display text-[1.05rem] font-semibold text-navy-800 hover:bg-sky-50 aria-[current=page]:bg-sky-100"
+                  className="whitespace-nowrap rounded-full px-1.5 py-2 font-display text-[0.95rem] font-semibold 2xl:px-3 2xl:text-[1.05rem] text-navy-800 hover:bg-sky-50 aria-[current=page]:bg-sky-100"
                 >
                   {item.label}
                 </Link>
@@ -39,9 +39,9 @@ export function Header() {
           </ul>
         </nav>
 
-        <div className="ml-auto flex items-center gap-2 xl:ml-2">
-          <a href={site.links.parentLogin} className="btn-outline hidden whitespace-nowrap px-4 py-2 text-sm sm:inline-flex">Parent Login</a>
-          <a href={site.links.register} className="btn-sun hidden whitespace-nowrap px-4 py-2 text-sm sm:inline-flex">Register Now</a>
+        <div className="ml-auto flex items-center gap-2 xl:ml-1 2xl:ml-2">
+          <a href={site.links.parentLogin} className="btn-outline hidden whitespace-nowrap px-3.5 py-2 text-sm sm:inline-flex">Parent Login</a>
+          <a href={site.links.register} className="btn-sun hidden whitespace-nowrap px-3.5 py-2 text-sm sm:inline-flex">Register Now</a>
           <button
             type="button"
             className="btn ml-1 border-2 border-navy-800 px-3 py-2 text-sm xl:hidden"

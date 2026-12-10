@@ -33,8 +33,8 @@ export default function CampExperiencePage() {
             {[{ title: "Main Camp", list: mainSchedules }, { title: "Mini Gan Izzy (Ages 3–4)", list: miniSchedules }].map((g) => (
               <div key={g.title}>
                 <h3 className="text-xl font-extrabold">{g.title}</h3>
-                <ul className="mt-3 flex flex-wrap gap-2">
-                  {g.list.map((s) => <li key={s.href}><a href={s.href} className="btn-outline px-4 py-2 text-sm">{s.label}</a></li>)}
+                <ul className="mt-4 flex flex-wrap gap-3">
+                  {g.list.map((s) => <li key={s.href}><a href={s.href} aria-label={`${g.title} ${s.label} schedule`} className="btn-navy whitespace-nowrap px-6 py-3.5 text-lg shadow-md">{s.label}</a></li>)}
                 </ul>
               </div>
             ))}

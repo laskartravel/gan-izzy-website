@@ -1,15 +1,12 @@
-// Files (PDFs) that live with the old site. CONFIRM: copy them to this site (public/files) before
+// Files (PDFs) that still live with the old site. CONFIRM: copy them to this site (public/files) before
 // ganizzy.info moves here, or they stop working (see docs/REMAINING.md).
 const old = "https://www.ganizzy.info/media/pdf";
 
-// "Summer Schedule 2026" page: ten schedule PDFs. The first five are the main camp's weeks 1–5,
-// the last five Mini Gan Izzy's weeks 1–5 (checked by opening each one, Nov 27, 2026).
-const schedulePaths = [
-  "1375/xmel13750359", "1376/sxjY13760531", "1376/Ygjf13769216", "1377/qfDk13777076", "1378/odyq13787298",
-  "1375/wKda13753141", "1376/AldF13760533", "1376/VDCE13769535", "1377/PJfK13777020", "1378/xAqK13787615",
-];
-export const mainSchedules = schedulePaths.slice(0, 5).map((path, i) => ({ label: `Week ${i + 1}`, href: `${old}/${path}.pdf` }));
-export const miniSchedules = schedulePaths.slice(5).map((path, i) => ({ label: `Week ${i + 1}`, href: `${old}/${path}.pdf` }));
+// Last summer's (2026) schedules: copied from the old site's "Summer Schedule 2026" page into
+// public/files/schedules, so each button opens its PDF straight from this site (Dec 10, 2026).
+const weeks = [1, 2, 3, 4, 5];
+export const mainSchedules = weeks.map((n) => ({ label: `Week ${n}`, href: `/files/schedules/main-camp-week-${n}.pdf` }));
+export const miniSchedules = weeks.map((n) => ({ label: `Week ${n}`, href: `/files/schedules/mini-gan-izzy-week-${n}.pdf` }));
 
 // Hidden for now at the camp's request (Nov 27, 2026); set to true to show them on the Parents page again.
 export const showDownloads = false;

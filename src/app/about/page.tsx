@@ -68,8 +68,8 @@ export default function AboutPage() {
           <h2 id="facility-title" className="section-title">In the heart of Bucks County</h2>
           <div className="prose-camp">
             <p>Gan Izzy Day Camp is located at the {site.building}, {addressLine}, a spacious and well-maintained campus that is uniquely suited for a great day camp experience.</p>
-            <p>The spacious indoor, outdoor, and local park facilities let us provide campers with summer fun, whatever the weather is outside. Our bunk rooms and indoor facility are fully air conditioned.</p>
-            <p>The full size indoor swimming pool we use boasts diving boards, and swimming is monitored by trained and licensed aquatics professionals.</p>
+            <p>Our spacious indoor and newly renovated outdoor facilities let us provide campers with summer fun, whatever the weather is outside. Our bunk rooms and indoor facility are fully air conditioned.</p>
+            <p>We swim in a full-size swimming pool, and swimming is monitored by trained and licensed aquatics professionals.</p>
           </div>
         </div>
         <Image src={courtsWide} alt="The full outdoor basketball courts with the Gan Izzy logo painted on the court, and the fields beyond" sizes="(min-width: 1024px) 50vw, 100vw" placeholder="blur" className="w-full rounded-[2rem] object-cover shadow-xl" />

@@ -12,10 +12,10 @@ import poolGirls from "../../public/slides/pool-girls.jpg";
 
 export const pagePhotos = {
   about: { photo: trampolineGirls, alt: "Four girls in Camp Gan Izzy shirts at a trampoline park" },
-  campExperience: { photo: tripBoysPool, alt: "Two boys in Camp Gan Izzy shirts giving a thumbs up on a trip" },
+  campExperience: { photo: ballGameBoys, alt: "Boys in Camp Gan Izzy shirts playing a ball game together" },
   mini: { photo: miniPlaygroundBoys, alt: "Four Mini Gan Izzy boys smiling over the top of the playground" },
   parents: { photo: tripGirls, alt: "Girls in Camp Gan Izzy shirts giving a thumbs up at an amusement park" },
-  faq: { photo: ballGameBoys, alt: "Boys in Camp Gan Izzy shirts playing a ball game" },
+  faq: { photo: tripBoysPool, alt: "Two boys in Camp Gan Izzy shirts giving a thumbs up on a trip" },
   photos: { photo: lazyRiverBoys, alt: "Boys in camp shirts floating on tubes in a lazy river" },
   work: { photo: fieldGames, alt: "Boys playing ball on the big grass field" },
   contact: { photo: poolGirls, alt: "Four girls in camp T-shirts smiling in the pool" },

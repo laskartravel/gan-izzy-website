@@ -16,8 +16,8 @@ conflicting, or not checkable there. Each one says what the new site shows now a
 ## Outdated
 
 8. **All dates and rates are Summer 2026.** The new site shows them with a note: "last summer's dates and rates; Summer 2027 … will be posted soon". Send the 2027 numbers and change `src/data/season.ts` (set `isPast: false`).
-9. **Countdown.** It counts down to Winter Day Camp, Monday **December 28, 2026, 9:00 AM** (the next confirmed date). After that it hides itself. Send the Summer 2027 first day to switch it (`countdown` in `src/site.config.ts`).
-10. **Summer schedules.** The ten Summer 2026 schedule PDFs have no names on the old site; they're shown as "Schedule 1–10". Which week/group is each one?
+9. **Countdown.** Only the summer countdown is shown (the winter one was removed, Dec 10, 2026). It says "Dates coming soon" until the Summer 2027 first day is set (`summerCountdown` in `src/site.config.ts`).
+10. **Summer schedules.** The ten Summer 2026 schedule PDFs are now copied into `public/files/schedules` (main camp weeks 1–5, Mini Gan Izzy weeks 1–5, checked by opening each one).
 11. **Six Flags late night (July 7, 2026)** and **Summer Family FUN (July 16, 2026)**: past events, left out.
 
 ## Not checkable from the old site

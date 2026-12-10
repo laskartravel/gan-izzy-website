@@ -44,16 +44,24 @@ test("no page scrolls sideways on a phone", async ({ page }) => {
   }
 });
 
-test("the countdown shows days, hours and minutes before the start date", async ({ page }) => {
-  await page.clock.setFixedTime(new Date("2026-12-27T09:00:00-05:00"));
+// The summer countdown has no start date yet (site.config.ts), so it says so; the counting itself is
+// checked in tests/time-left.test.ts.
+test("the summer countdown says the dates are coming soon until there is a start date", async ({ page }) => {
   await page.goto("/");
-  await expect(page.getByRole("timer")).toHaveAttribute("aria-label", "1 days, 0 hours and 0 minutes to go");
+  await expect(page.getByText("Summer Day Camp 2027 begins")).toBeVisible();
+  await expect(page.getByText("Dates coming soon")).toBeVisible();
+  await expect(page.getByRole("timer")).toHaveCount(0);
 });
 
-test("the countdown disappears once camp has started", async ({ page }) => {
-  await page.clock.setFixedTime(new Date("2026-12-29T09:00:00-05:00"));
-  await page.goto("/");
-  await expect(page.getByRole("timer")).toHaveCount(0);
+test("each summer schedule button opens its PDF from this site", async ({ page, request }) => {
+  await page.goto("/camp-experience");
+  const buttons = page.locator("#schedules a");
+  await expect(buttons).toHaveCount(10);
+  for (const href of await buttons.evaluateAll((links) => links.map((a) => a.getAttribute("href")))) {
+    const res = await request.get(href!);
+    expect(res.status(), href!).toBe(200);
+    expect(res.headers()["content-type"], href!).toContain("pdf");
+  }
 });
 
 test("sitemap and robots list the site", async ({ request }) => {
