@@ -15,7 +15,8 @@ export const metadata: Metadata = {
   alternates: { canonical: "/camp-experience" },
 };
 
-const activityPhotos = [photos.ballGame, photos.swim1, photos.waterpark1, photos.challah2, photos.reptile1, photos.friends4, photos.crafts, photos.waterpark3, photos.challah1];
+// Each photo must match its activity. Overnight Camping has no camp photo yet (Dec 15, 2026), so it shows none.
+const activityPhotos = [photos.fieldCatch, photos.swim1, photos.tripGroup3, photos.challah2, photos.reptile1, photos.friends4, photos.crafts, null, photos.challah1];
 
 export default function CampExperiencePage() {
   return (
@@ -48,7 +49,7 @@ export default function CampExperiencePage() {
         <ul className="mt-10 grid gap-6 md:grid-cols-2">
           {activities.map((a, i) => (
             <li key={a.title} className="card flex gap-5">
-              <Snapshot photo={activityPhotos[i]} tilt={i % 2 ? 3 : -3} className="w-32 shrink-0 self-start" />
+              {activityPhotos[i] && <Snapshot photo={activityPhotos[i]} tilt={i % 2 ? 3 : -3} className="w-32 shrink-0 self-start" />}
               <div>
                 <h3 className="text-2xl font-extrabold">{a.title}</h3>
                 <p className="mt-2 leading-relaxed text-navy-700">{a.text}</p>
@@ -95,7 +96,7 @@ export default function CampExperiencePage() {
           </div>
         </div>
         <div className="grid grid-cols-2 gap-4">
-          <Snapshot photo={photos.challah1} tilt={-3} />
+          <Snapshot photo={photos.challah1} tilt={-3} className="self-start" />
           <Snapshot photo={photos.challah2} tilt={3} className="mt-8" />
         </div>
       </section>

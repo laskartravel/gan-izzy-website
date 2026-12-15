@@ -72,7 +72,7 @@ export default function AboutPage() {
             <p>We swim in a full-size swimming pool, and swimming is monitored by trained and licensed aquatics professionals.</p>
           </div>
         </div>
-        <Image src={courtsWide} alt="The full outdoor basketball courts with the Gan Izzy logo painted on the court, and the fields beyond" sizes="(min-width: 1024px) 50vw, 100vw" placeholder="blur" className="w-full rounded-[2rem] object-cover shadow-xl" />
+        <Image src={courtsWide} alt="The outdoor basketball courts with several hoops, and the fields beyond" sizes="(min-width: 1024px) 50vw, 100vw" placeholder="blur" className="w-full rounded-[2rem] object-cover shadow-xl" />
       </section>
 
       <section id="families" aria-labelledby="families-title" className="mt-20 bg-sky-50 py-16">

@@ -20,7 +20,7 @@ const quickFacts = [
 const highlights = [
   { ...activities[1], photo: photos.swim2 },
   { ...activities[2], photo: photos.waterparkBoys },
-  { ...activities[0], photo: photos.fieldGames },
+  { ...activities[0], photo: photos.fieldCatch },
   { ...activities[8], photo: photos.challahGroup },
 ];
 

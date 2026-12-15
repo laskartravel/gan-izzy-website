@@ -44,4 +44,5 @@ export const photos = {
   waterparkBoys: p("waterpark-boys", "Three boys in Camp Gan Izzy shirts smiling at a water park", 900, 675),
   challahGroup: p("challah-group", "A group of girls smiling while they braid challah", 900, 675),
   fieldGames: p("field-games", "Boys playing football on the big grass field", 900, 600),
+  fieldCatch: p("field-catch", "Boys leaping to catch a football on the big grass field", 900, 675),
 };
