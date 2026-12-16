@@ -35,7 +35,7 @@ export default function AboutPage() {
           </p>
         </div>
         <div className="relative mx-auto h-96 w-full max-w-sm">
-          <Snapshot photo={photos.friends2} tilt={-5} className="absolute left-0 top-0 w-56" />
+          <Snapshot photo={photos.lifeVests} tilt={-5} className="absolute left-0 top-0 w-56" />
           <Snapshot photo={photos.climb} tilt={6} className="absolute right-0 top-28 w-40" />
           <Snapshot photo={photos.challah1} tilt={-2} className="absolute bottom-0 left-8 w-52" />
         </div>

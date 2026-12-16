@@ -26,7 +26,7 @@ export const activities = [
 // "Activities & Adventures": the trip list, as written.
 export const trips = [
   "Six Flags Great Adventure", "Dorney Park", "Bounce U", "The Franklin Institute", "Altitude", "Urban Air", "The Funplex & The Splashplex",
-  "Laser Tag", "Bowling", "Clementon Park & Splash World", "Big Kahuna's", "Crayola Factory", "Diggerland", "Nex Level Arena",
+  "Laser Tag", "Bowling", "Big Kahuna's", "Crayola Factory", "Diggerland", "Doyle Farm", "Roller Skating",
   "Amusement Parks", "Museums",
 ];
 

@@ -32,7 +32,6 @@ export const site = {
     staffApplication: "https://www.ganizzy.info/templates/articlecco_cdo/aid/4214439/jewish/Staff-Member-Application.htm",
     citRegistration: "https://www.ganizzy.info/templates/articlecco_cdo/aid/5762252/jewish/CIT-Summer-Day-Camp-Registration.htm",
     winterRegistration: "https://www.ganizzy.info/templates/articlecco_cdo/aid/6710733/jewish/Winter-Day-Camp-Registration-2026.htm",
-    scholarshipApplication: "https://www.ganizzy.info/templates/articlecco_cdo/aid/5670914/jewish/Scholarship-Application.htm",
     scholarshipDonation: "https://www.ganizzy.info/templates/articlecco_cdo/aid/4160767/jewish/Scholarship-Donation.htm",
     hebrewSchool: "http://funhebrewschool.com",
   },

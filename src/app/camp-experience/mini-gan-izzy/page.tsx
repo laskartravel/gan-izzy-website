@@ -14,7 +14,7 @@ export const metadata: Metadata = {
 export default function MiniGanIzzyPage() {
   return (
     <>
-      <PageHero photo={pagePhotos.mini.photo} photoAlt={pagePhotos.mini.alt} eyebrow="Preschool division · ages 3 & 4" title="Mini Gan Izzy: big smiles start small!">
+      <PageHero photo={pagePhotos.mini.photo} photoAlt={pagePhotos.mini.alt} photoPosition={pagePhotos.mini.position} eyebrow="Preschool division · ages 3 & 4" title="Mini Gan Izzy: big smiles start small!">
         <p>A warm, nurturing, and exciting introduction to camp life for children ages 3 &amp; 4 years old (must be potty trained).</p>
       </PageHero>
       <section className="container-page mt-16 grid gap-10 lg:grid-cols-[1.5fr_1fr]">
@@ -29,14 +29,13 @@ export default function MiniGanIzzyPage() {
           <ul className="mt-3 list-disc space-y-2 pl-5 text-navy-700">
             <li>Ages 3 &amp; 4, must be potty trained.</li>
             <li>Please send a change of clothing in a ziplock bag.</li>
-            <li>Summer 2026 ran June 25 – July 24 (as listed on the Mini Gan Izzy flyer).</li>
           </ul>
           <a href={site.links.register} className="btn-sun mt-6 w-full">Register for Mini Gan Izzy</a>
         </aside>
       </section>
       <section aria-label="Mini Gan Izzy photos" className="container-page mt-14">
-        <ul className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-6">
-          {[photos.miniBoysHug, photos.miniPizzaGirl, photos.miniBaking, photos.miniPizza, photos.miniSlide, photos.miniPlayground].map((ph) => (
+        <ul className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-5">
+          {[photos.miniBoysHug, photos.miniBaking, photos.miniSlide, photos.miniScooterGirl, photos.miniBallBoy].map((ph) => (
             <li key={ph.src}>
               <Image src={ph.src} alt={ph.alt} width={ph.width} height={ph.height} sizes="(min-width: 1024px) 16vw, (min-width: 640px) 33vw, 50vw" className="aspect-[3/4] w-full rounded-2xl object-cover shadow-md" />
             </li>

@@ -19,8 +19,7 @@ export default function ScholarshipsPage() {
         <div className="card">
           <h2 className="text-2xl font-extrabold">Apply for a scholarship</h2>
           <p className="mt-2 leading-relaxed text-navy-700">The scholarship fund of the Jewish Federation of Greater Philadelphia enables dozens of children to experience the summer of a lifetime at Gan Izzy Day Camp.</p>
-          <p className="mt-3 leading-relaxed text-navy-700">If you need help with tuition, register using Rate B, then fill out a scholarship application. Questions? Call <a href={phoneHref} className="link">{phoneDisplay}</a> or email <a href={`mailto:${site.email}`} className="link">{site.email}</a>.</p>
-          <a href={site.links.scholarshipApplication} className="btn-navy mt-6">Scholarship application</a>
+          <p className="mt-3 leading-relaxed text-navy-700">If you need help with tuition, register using Rate B, then fill out a scholarship application in your parent portal. Questions? Call <a href={phoneHref} className="link">{phoneDisplay}</a> or email <a href={`mailto:${site.email}`} className="link">{site.email}</a>.</p>
         </div>
         <div className="card">
           <h2 className="text-2xl font-extrabold">Give a child a summer</h2>

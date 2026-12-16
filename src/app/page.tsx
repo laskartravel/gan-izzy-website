@@ -18,9 +18,9 @@ const quickFacts = [
 
 // Shown with large photos, so only activities with a sharp camp photo (the rest are on Camp Experience).
 const highlights = [
-  { ...activities[1], photo: photos.swim2 },
-  { ...activities[2], photo: photos.waterparkBoys },
-  { ...activities[0], photo: photos.fieldCatch },
+  { ...activities[1], photo: photos.poolSunny },
+  { ...activities[2], photo: photos.playplaceGirls },
+  { ...activities[0], photo: photos.soccerCourt },
   { ...activities[8], photo: photos.challahGroup },
 ];
 
@@ -70,8 +70,8 @@ export default function HomePage() {
       <section aria-labelledby="welcome" className="container-page mt-24 grid items-center gap-12 lg:grid-cols-2">
         <div className="relative mx-auto h-96 w-full max-w-lg sm:h-[28rem]">
           <Snapshot photo={photos.friends5} tilt={-6} className="absolute left-0 top-6 w-60 sm:w-72" />
-          <Snapshot photo={photos.swim1} tilt={5} className="absolute right-0 top-0 w-48 sm:w-60" />
-          <Snapshot photo={photos.waterpark3} tilt={-2} className="absolute bottom-0 left-1/4 w-56 sm:w-64" />
+          <Snapshot photo={photos.shavingCreamBoys} tilt={5} className="absolute right-0 top-0 w-40 sm:w-48" />
+          <Snapshot photo={photos.waterparkThumbsBoys} tilt={-2} className="absolute bottom-0 left-1/4 w-44 sm:w-52" />
         </div>
         <div>
           <p className="eyebrow">Welcome</p>

@@ -5,7 +5,7 @@ export const nav = [
   { href: "/camp-experience#schedules", label: "Past Schedules" },
   { href: "/parents", label: "Parents" },
   { href: "/photos", label: "Photos & Videos" },
-  { href: "/contact", label: "Contact" },
+  { href: "/contact", label: "Contact Us" },
 ];
 
 // Less prominent pages: in the footer (and the phone menu), not the top menu.

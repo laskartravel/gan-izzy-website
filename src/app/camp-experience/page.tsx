@@ -16,7 +16,7 @@ export const metadata: Metadata = {
 };
 
 // Each photo must match its activity. Overnight Camping has no camp photo yet (Dec 15, 2026), so it shows none.
-const activityPhotos = [photos.fieldCatch, photos.swim1, photos.tripGroup3, photos.challah2, photos.reptile1, photos.friends4, photos.crafts, null, photos.challah1];
+const activityPhotos = [photos.zoomedSoccer, photos.swim1, photos.tripGroup3, photos.challah2, photos.reptile1, photos.friends4, photos.crafts, null, photos.challah1];
 
 export default function CampExperiencePage() {
   return (
@@ -30,6 +30,7 @@ export default function CampExperiencePage() {
           <p className="eyebrow">Weekly schedules</p>
           <h2 id="schedules-title" className="section-title">Summer schedules</h2>
           <p className="mt-3 max-w-2xl text-lg text-navy-700">Take a look at last summer’s schedules to get a feel for what your child can look forward to at Gan Izzy.</p>
+          <p className="mt-3 text-lg font-bold text-navy-900">Click on a week to open its schedule.</p>
           <div className="mt-6 grid gap-6 md:grid-cols-2">
             {[{ title: "Main Camp", list: mainSchedules }, { title: "Mini Gan Izzy (Ages 3–4)", list: miniSchedules }].map((g) => (
               <div key={g.title}>

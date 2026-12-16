@@ -14,8 +14,8 @@ export const metadata: Metadata = {
 };
 
 const sections = [
-  ["register", "Registration"], ["dates-rates", "Dates & rates"], ["transportation", "Busing, pre-care & after-care"], ["payments", "Payments"],
-  ["scholarships", "Scholarships & donations"], ["refer", "Refer a friend"], ["communication", "Communication"], ["tax-id", "Tax ID"],
+  ["register", "Registration"], ["dates-rates", "Dates & rates"], ["transportation", "Busing, pre-care & after-care"],
+  ["scholarships", "Scholarships & donations"], ["refer", "Refer a friend"], ["communication", "Communication"], ["payments", "Payments"], ["tax-id", "Tax ID"],
 ];
 
 export default function ParentsPage() {
@@ -76,7 +76,7 @@ export default function ParentsPage() {
         </div>
         <div className="mt-6 grid gap-5 md:grid-cols-3">
           <div className="card"><h3 className="text-xl font-extrabold">Rate A</h3><p className="mt-2 text-navy-700">{season.rateA}</p></div>
-          <div className="card"><h3 className="text-xl font-extrabold">Rate B</h3><p className="mt-2 text-navy-700">{season.rateB} If you need additional assistance, please register using Rate B and complete a <a href="#scholarships" className="link">scholarship application</a>.</p></div>
+          <div className="card"><h3 className="text-xl font-extrabold">Rate B</h3><p className="mt-2 text-navy-700">{season.rateB} If you need additional assistance, please register using Rate B and complete a scholarship application in your parent portal.</p></div>
           <div className="card"><h3 className="text-xl font-extrabold">Early bird discount</h3><p className="mt-2 text-navy-700">{season.earlyBird}</p></div>
         </div>
       </section>
@@ -101,15 +101,6 @@ export default function ParentsPage() {
             ))}
           </ul>
         </div>
-      </section>
-
-      <section id="payments" aria-labelledby="payments-title" className="container-page mt-16">
-        <p className="eyebrow">Payment &amp; cancellation policy</p>
-        <h2 id="payments-title" className="section-title">Paying for camp</h2>
-        <ul className="mt-6 space-y-3">
-          {season.payment.map((line) => <li key={line} className="card py-4">{line}</li>)}
-        </ul>
-        <p className="mt-4 text-navy-700">Payments are made in the <a href={site.links.parentLogin} className="link">parent portal</a>.</p>
       </section>
 
       <section id="scholarships" aria-labelledby="scholarships-title" className="container-page mt-16">
@@ -148,6 +139,15 @@ export default function ParentsPage() {
           <ul className="mt-3 list-disc space-y-2 pl-5 text-navy-700">{whenToCall.map((w) => <li key={w}>{w}</li>)}</ul>
           <p className="mt-4 text-navy-700">Any changes are shared with parents by email (please check daily) and by a flyer in your child’s backpack.</p>
         </div>
+      </section>
+
+      <section id="payments" aria-labelledby="payments-title" className="container-page mt-16">
+        <p className="eyebrow">Payment &amp; cancellation policy</p>
+        <h2 id="payments-title" className="section-title">Paying for camp</h2>
+        <ul className="mt-6 space-y-3">
+          {season.payment.map((line) => <li key={line} className="card py-4">{line}</li>)}
+        </ul>
+        <p className="mt-4 text-navy-700">Payments are made in the <a href={site.links.parentLogin} className="link">parent portal</a>.</p>
       </section>
 
       <section id="downloads" aria-labelledby="tax-title" className={`container-page mt-16 grid gap-6 ${showDownloads ? "lg:grid-cols-2" : ""}`}>
