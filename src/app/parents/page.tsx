@@ -49,7 +49,7 @@ export default function ParentsPage() {
         <h2 id="rates-title" className="section-title">{season.name}</h2>
         {season.isPast && (
           <p className="mt-4 rounded-2xl border-2 border-sun-400 bg-sun-300/40 p-4 font-semibold">
-            These are last summer’s dates and rates. Summer 2027 dates and rates will be posted here soon; call the office for the latest.
+            The prices below are last summer’s. Summer 2027 rates will be posted here soon; call the office for the latest.
           </p>
         )}
         <dl className="mt-6 grid gap-4 sm:grid-cols-3">

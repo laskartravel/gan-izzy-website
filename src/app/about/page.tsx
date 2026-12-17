@@ -34,10 +34,10 @@ export default function AboutPage() {
             <a href={phoneHref} className="link">{phoneDisplay}</a> · <a href={`mailto:${site.email}`} className="link">{site.email}</a>
           </p>
         </div>
-        <div className="relative mx-auto h-96 w-full max-w-sm">
-          <Snapshot photo={photos.lifeVests} tilt={-5} className="absolute left-0 top-0 w-56" />
-          <Snapshot photo={photos.climb} tilt={6} className="absolute right-0 top-28 w-40" />
-          <Snapshot photo={photos.challah1} tilt={-2} className="absolute bottom-0 left-8 w-52" />
+        <div className="relative mx-auto h-96 w-full max-w-sm sm:h-[30rem] sm:max-w-md">
+          <Snapshot photo={photos.lifeVests} tilt={-5} className="absolute left-0 top-0 w-56 sm:w-64" />
+          <Snapshot photo={photos.climb} tilt={6} className="absolute right-0 top-28 w-40 sm:top-32 sm:w-48" />
+          <Snapshot photo={photos.challah1} tilt={-2} className="absolute bottom-0 left-6 w-52 sm:w-64" />
         </div>
       </section>
 

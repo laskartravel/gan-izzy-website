@@ -14,10 +14,11 @@ export const photos = {
   tripGroup1: p("trip-group-1", "Two boys in camp shirts on an amusement park ride", 900, 675),
   tripGroup2: p("trip-group-2", "Two smiling campers in orange camp shirts", 900, 990),
   tripGroup3: p("trip-group-3", "Girls in Camp Gan Izzy shirts giving a thumbs up at an amusement park", 900, 675),
+  tripGroup3Close: p("trip-group-3-close", "Girls in Camp Gan Izzy shirts giving a thumbs up at an amusement park", 675, 675),
   climb: p("climb", "Two girls in Camp Gan Izzy shirts at a trampoline park", 774, 883),
   volleyball1: p("volleyball-1", "The outdoor basketball court with trees all around", 900, 600),
   volleyball2: p("volleyball-2", "Boys playing ball on the big grass field", 900, 600),
-  reptile1: p("reptile-1", "Boys meeting a large yellow snake at a reptile show", 900, 675),
+  reptile1: p("reptile-1-close", "A boy meeting a large yellow snake at a reptile show", 675, 675),
   reptile2: p("reptile-2", "A boy touching a large snake at a reptile show", 900, 915),
   friends1: p("friends-1", "Two campers with pool noodles, smiling", 900, 737),
   friends2: p("friends-2", "Four girls together in the pool", 900, 420),
@@ -57,7 +58,7 @@ export const photos = {
   miniBallBoy: p("mini-ball-boy-v2", "A smiling Mini Gan Izzy boy holding a big yellow ball", 729, 972),
   // Sent by the camp by email, Dec 16, 2026 (Rechama's checklist).
   swimBoys: p("swim-boys", "Two young campers smiling by the pool, one in a life vest", 900, 1142),
-  overnightCamping: p("overnight-camping", "Three girls in Camp Gan Izzy shirts by their tent at the campsite", 1000, 827),
+  overnightCamping: p("overnight-camping-close", "Three girls in Camp Gan Izzy shirts by their tent at the campsite", 710, 717),
   miniTurtle: p("mini-turtle", "A Mini Gan Izzy boy gently petting a turtle", 750, 1000),
   miniPuppet: p("mini-puppet", "A Mini Gan Izzy girl showing the sock puppet she made", 900, 1200),
 };

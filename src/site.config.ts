@@ -37,8 +37,8 @@ export const site = {
   },
 
   // The countdown on the home page (summer camp only, Dec 10, 2026). It disappears once camp has
-  // started; with no date yet (null) it shows "Dates coming soon". CONFIRM: the first day of Summer 2027.
-  summerCountdown: { label: "Summer Day Camp 2027 begins", startsAt: null as string | null },
+  // started; with no date yet (null) it shows "Dates coming soon". June 21, 2027 for now (Dec 17, 2026; not final).
+  summerCountdown: { label: "Summer Day Camp 2027 begins", startsAt: "2027-06-21T09:00:00-04:00" as string | null },
 
   // Videos hosted with the old site (large files; they only load when someone presses play).
   videos: [

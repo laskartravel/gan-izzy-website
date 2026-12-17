@@ -1,18 +1,19 @@
 // Dates, hours and prices for the current season, copied word for word from the old
 // "Dates & Rates", "Transportation & Pre/After Care" and "Refer a Friend" pages.
-// CONFIRM: these are the Summer 2026 numbers. Replace them when the Summer 2027 rates are set
-// (only this file needs to change).
+// Summer 2027 dates: June 21 – July 23 for now (Rabbi Lezell, Dec 17, 2026; not final yet).
+// CONFIRM: the prices are still the Summer 2026 numbers, and the Session 1 and 2 dates are not set.
+// Replace them when the Summer 2027 rates are set (only this file needs to change).
 
 export const season = {
-  name: "Summer 2026",
-  isPast: true, // shows a "2027 rates coming soon" note while the numbers are last season's
-  dates: "June 22 – July 24, 2026",
+  name: "Summer 2027",
+  isPast: true, // shows a "2027 rates coming soon" note while the prices are last season's
+  dates: "June 21 – July 23, 2027",
   hours: "9:00 AM – 3:30 PM",
   registrationFee: "$60 non-refundable registration fee per camper",
   rates: [
-    { session: "Full Summer", dates: "June 22 – July 24", rateA: "$1,975", rateB: "$1,550" },
-    { session: "Session 1", dates: "June 22 – July 2", rateA: "$790", rateB: "$620" },
-    { session: "Session 2", dates: "July 6 – July 24", rateA: "$1,185", rateB: "$930" },
+    { session: "Full Summer", dates: "June 21 – July 23", rateA: "$1,975", rateB: "$1,550" },
+    { session: "Session 1", dates: "Dates coming soon", rateA: "$790", rateB: "$620" },
+    { session: "Session 2", dates: "Dates coming soon", rateA: "$1,185", rateB: "$930" },
     { session: "Weekly Option", dates: "Any week", rateA: "$395 / week", rateB: "$310 / week" },
   ],
   rateA:

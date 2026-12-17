@@ -44,13 +44,13 @@ test("no page scrolls sideways on a phone", async ({ page }) => {
   }
 });
 
-// The summer countdown has no start date yet (site.config.ts), so it says so; the counting itself is
-// checked in tests/time-left.test.ts.
-test("the summer countdown says the dates are coming soon until there is a start date", async ({ page }) => {
+// The summer countdown shows the start date from site.config.ts and counts down to it; the counting
+// itself is checked in tests/time-left.test.ts.
+test("the summer countdown shows the first day of camp and counts down to it", async ({ page }) => {
   await page.goto("/");
   await expect(page.getByText("Summer Day Camp 2027 begins")).toBeVisible();
-  await expect(page.getByText("Dates coming soon")).toBeVisible();
-  await expect(page.getByRole("timer")).toHaveCount(0);
+  await expect(page.getByText("Monday, June 21, 2027")).toBeVisible();
+  await expect(page.getByRole("timer")).toHaveCount(1);
 });
 
 test("each summer schedule button opens that week's schedule picture from this site", async ({ page, request }) => {
