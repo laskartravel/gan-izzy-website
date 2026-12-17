@@ -47,11 +47,9 @@ export default function ParentsPage() {
       <section id="dates-rates" aria-labelledby="rates-title" className="container-page mt-16">
         <p className="eyebrow">Dates &amp; rates</p>
         <h2 id="rates-title" className="section-title">{season.name}</h2>
-        {season.isPast && (
-          <p className="mt-4 rounded-2xl border-2 border-sun-400 bg-sun-300/40 p-4 font-semibold">
-            The prices below are last summer’s. Summer 2027 rates will be posted here soon; call the office for the latest.
-          </p>
-        )}
+        <p className="mt-4 rounded-2xl border-2 border-sun-400 bg-sun-300/40 p-4 font-semibold">
+          These are the {season.name} rates. Camp is closed Monday, July 5, for the Independence Day holiday.
+        </p>
         <dl className="mt-6 grid gap-4 sm:grid-cols-3">
           <div className="card"><dt className="text-sm font-bold uppercase tracking-wider text-sky-700">Summer dates</dt><dd className="mt-1 font-display text-2xl font-extrabold">{season.dates}</dd></div>
           <div className="card"><dt className="text-sm font-bold uppercase tracking-wider text-sky-700">Daily hours</dt><dd className="mt-1 font-display text-2xl font-extrabold">{season.hours}</dd></div>

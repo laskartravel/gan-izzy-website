@@ -74,3 +74,16 @@ test("sitemap and robots list the site", async ({ request }) => {
   for (const path of pages) expect(sitemap).toContain(`https://www.ganizzy.info${path === "/" ? "" : path}<`);
   expect(await (await request.get("/robots.txt")).text()).toContain("Disallow: /"); // until ALLOW_INDEXING=1 on the real address
 });
+
+test("an album photo opens in a viewer that goes through the album and closes", async ({ page }) => {
+  await page.goto("/photos/summer-day-camp-2026");
+  await page.getByRole("button", { name: /^Open photo 1 of / }).click();
+  const viewer = page.getByRole("dialog");
+  await expect(viewer.getByText(/^1 of \d+$/)).toBeVisible();
+  await viewer.getByRole("button", { name: "Next photo" }).click();
+  await expect(viewer.getByText(/^2 of \d+$/)).toBeVisible();
+  await page.keyboard.press("ArrowLeft");
+  await expect(viewer.getByText(/^1 of \d+$/)).toBeVisible();
+  await page.keyboard.press("Escape");
+  await expect(viewer).toHaveCount(0);
+});

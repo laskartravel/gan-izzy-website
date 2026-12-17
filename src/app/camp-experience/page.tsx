@@ -19,12 +19,12 @@ export const metadata: Metadata = {
 const activityPhotos = [photos.zoomedSoccer, photos.swimBoys, photos.tripGroup3Close, photos.challah2, photos.reptile1, photos.friends4, photos.crafts, photos.overnightCamping, photos.challah1];
 
 // One smiling photo and one bright label color per division, in the same order as divisions in
-// src/data/content.ts (Rabbi Lezell, Dec 17, 2026: colorful cards with big photos).
+// src/data/content.ts (Rabbi Lezell, Dec 17, 2026: colorful cards; photos chosen by the camp).
 const divisionCards = [
   { photo: photos.miniPlayground, position: "center 30%", color: "bg-pink-500" },
-  { photo: photos.friends5, position: "center 25%", color: "bg-sun-500" },
-  { photo: photos.climb, position: "center 30%", color: "bg-emerald-600" },
-  { photo: photos.waterparkBoys, position: "center 40%", color: "bg-sky-600" },
+  { photo: photos.transitionalPoolBoy, position: "center 40%", color: "bg-sun-500" },
+  { photo: photos.friends5, position: "center 25%", color: "bg-emerald-600" },
+  { photo: photos.seniorThreeGirls, position: "center 30%", color: "bg-sky-600" },
   { photo: photos.poolGroup, position: "center 70%", color: "bg-purple-600" },
 ];
 
@@ -84,16 +84,16 @@ export default function CampExperiencePage() {
         <p className="eyebrow">Our divisions</p>
         <h2 id="divisions-title" className="section-title">Entering preschool to age 13</h2>
         <p className="mt-3 max-w-3xl text-lg text-navy-700">Age-appropriate groups with our core values of safety, fun, friendship, encouragement, and Jewish pride. Every division includes sports, creative arts and crafts, swim and water fun, trips, games and performances, and lots of camp spirit.</p>
-        <ul className="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+        <ul className="mt-8 grid max-w-5xl gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {divisions.map((d, i) => (
             <li key={d.name} className="overflow-hidden rounded-[2rem] bg-white shadow-[0_8px_30px_rgba(23,142,224,0.15)]">
-              <Image src={divisionCards[i].photo.src} alt={divisionCards[i].photo.alt} width={divisionCards[i].photo.width} height={divisionCards[i].photo.height} sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw" className="aspect-[4/3] w-full object-cover" style={{ objectPosition: divisionCards[i].position }} />
-              <div className={`${divisionCards[i].color} px-6 py-4 text-white`}>
-                <h3 className="text-2xl font-extrabold text-white">{d.name}</h3>
-                <p className="mt-1 text-lg font-bold">{d.group}</p>
+              <Image src={divisionCards[i].photo.src} alt={divisionCards[i].photo.alt} width={divisionCards[i].photo.width} height={divisionCards[i].photo.height} sizes="(min-width: 1024px) 330px, (min-width: 640px) 50vw, 100vw" className="aspect-[3/2] w-full object-cover" style={{ objectPosition: divisionCards[i].position }} />
+              <div className={`${divisionCards[i].color} px-5 py-3 text-white`}>
+                <h3 className="text-xl font-extrabold text-white">{d.name}</h3>
+                <p className="font-bold">{d.group}</p>
               </div>
-              <div className="p-6">
-                <p className="leading-relaxed text-navy-700">{d.text}</p>
+              <div className="p-5">
+                <p className="text-[0.95rem] leading-relaxed text-navy-700">{d.text}</p>
                 {d.name === "Mini Gan Izzy" && <Link href="/camp-experience/mini-gan-izzy" className="btn-sun mt-4">More about Mini Gan Izzy →</Link>}
               </div>
             </li>
