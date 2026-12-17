@@ -23,9 +23,9 @@ const activityPhotos = [photos.zoomedSoccer, photos.swimBoys, photos.tripGroup3C
 const divisionCards = [
   { photo: photos.miniPlayground, position: "center 30%", color: "bg-pink-500" },
   { photo: photos.transitionalPoolBoy, position: "center 40%", color: "bg-sun-500" },
-  { photo: photos.friends5, position: "center 25%", color: "bg-emerald-600" },
+  { photo: photos.friends5, position: "center 0%", color: "bg-emerald-600" },
   { photo: photos.seniorThreeGirls, position: "center 30%", color: "bg-sky-600" },
-  { photo: photos.poolGroup, position: "center 70%", color: "bg-purple-600" },
+  { photo: photos.pioneerFourGirls, position: "center 5%", color: "bg-purple-600" },
 ];
 
 export default function CampExperiencePage() {
@@ -87,7 +87,7 @@ export default function CampExperiencePage() {
         <ul className="mt-8 grid max-w-5xl gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {divisions.map((d, i) => (
             <li key={d.name} className="overflow-hidden rounded-[2rem] bg-white shadow-[0_8px_30px_rgba(23,142,224,0.15)]">
-              <Image src={divisionCards[i].photo.src} alt={divisionCards[i].photo.alt} width={divisionCards[i].photo.width} height={divisionCards[i].photo.height} sizes="(min-width: 1024px) 330px, (min-width: 640px) 50vw, 100vw" className="aspect-[3/2] w-full object-cover" style={{ objectPosition: divisionCards[i].position }} />
+              <Image src={divisionCards[i].photo.src} alt={divisionCards[i].photo.alt} width={divisionCards[i].photo.width} height={divisionCards[i].photo.height} sizes="(min-width: 1024px) 330px, (min-width: 640px) 50vw, 100vw" className="aspect-[2/1] w-full object-cover" style={{ objectPosition: divisionCards[i].position }} />
               <div className={`${divisionCards[i].color} px-5 py-3 text-white`}>
                 <h3 className="text-xl font-extrabold text-white">{d.name}</h3>
                 <p className="font-bold">{d.group}</p>

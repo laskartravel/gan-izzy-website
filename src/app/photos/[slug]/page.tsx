@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { AlbumGrid } from "@/components/album-grid";
 import { PageHero } from "@/components/page-hero";
-import { findGallery, galleries, galleryName } from "@/data/galleries";
+import { findGallery, fullSize, galleries, galleryName, thumbnail } from "@/data/galleries";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -27,7 +27,7 @@ export default async function GalleryPage({ params }: Props) {
         <p>{g.photos.length} photos. <Link href="/photos" className="underline">All galleries</Link></p>
       </PageHero>
       <section className="container-page mt-10">
-        <AlbumGrid photos={g.photos} name={name} />
+        <AlbumGrid thumbnails={g.photos.map((src) => thumbnail(g, src))} large={g.googleAlbums.length ? g.photos.map(fullSize) : null} name={name} />
       </section>
     </>
   );

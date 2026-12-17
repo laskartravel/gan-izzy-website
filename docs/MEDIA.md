@@ -10,6 +10,12 @@ small printed "snapshots". No stock photos, no AI images, nothing from other cam
 All 13 old galleries, 2,936 photos, newest first. The pages show them straight from ChabadOne's photo
 server (w2.chabad.org). Rebuild the list from a new export with `node scripts/extract-galleries.mjs <export.md>`.
 
+Since Dec 17, 2026 the two 2026 galleries show the camp's Google Photos albums instead (links in each gallery's
+`googleAlbums`; Mini Gan Izzy is five weekly albums in one gallery). Their photos are large, so clicking one opens a
+viewer. The older galleries only have small photos, so they don't open a viewer (Rabbi Lezell's request). Google
+photos load with `referrerPolicy="no-referrer"`, because Google refuses some requests that name our site.
+If the camp adds photos to an album, the photo list in galleries.json has to be fetched again.
+
 | Gallery | Photos | New page |
 |---|---|---|
 | Summer Day Camp 2026 | 250 | /photos/summer-day-camp-2026 |

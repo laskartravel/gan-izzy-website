@@ -32,6 +32,7 @@ export function HeroSlider({ slides, children }: { slides: Slide[]; children: Re
           priority={i === 0}
           placeholder="blur"
           className={`object-cover transition-opacity duration-1000 ${i === current ? "opacity-100" : "opacity-0"}`}
+          style={{ objectPosition: s.position }}
           aria-hidden={i !== current}
         />
       ))}

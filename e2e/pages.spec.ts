@@ -87,3 +87,9 @@ test("an album photo opens in a viewer that goes through the album and closes", 
   await page.keyboard.press("Escape");
   await expect(viewer).toHaveCount(0);
 });
+
+test("albums with only the old site's small photos don't open a viewer", async ({ page }) => {
+  await page.goto("/photos/summer-day-camp-2025");
+  await expect(page.getByRole("img", { name: /photo 1$/ })).toBeVisible();
+  await expect(page.getByRole("button", { name: /^Open photo/ })).toHaveCount(0);
+});

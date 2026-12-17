@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { PageHero } from "@/components/page-hero";
 import { pagePhotos } from "@/data/page-photos";
-import { galleries, galleryName } from "@/data/galleries";
+import { galleries, galleryName, thumbnail } from "@/data/galleries";
 import { site } from "@/site.config";
 
 export const metadata: Metadata = {
@@ -25,8 +25,8 @@ export default function PhotosPage() {
               <Link href={`/photos/${g.slug}`} className="card block p-3 transition hover:-translate-y-1 hover:shadow-xl">
                 <div className="grid grid-cols-3 gap-1 overflow-hidden rounded-2xl">
                   {g.photos.slice(0, 6).map((src) => (
-                    // eslint-disable-next-line @next/next/no-img-element -- photos stay on the old site's photo server
-                    <img key={src} src={src} alt="" width={200} height={150} loading="lazy" className="aspect-square h-full w-full object-cover" />
+                    // eslint-disable-next-line @next/next/no-img-element -- photos stay on the old site's or Google's photo server
+                    <img key={src} src={thumbnail(g, src)} alt="" referrerPolicy="no-referrer" width={200} height={150} loading="lazy" className="aspect-square h-full w-full object-cover" />
                   ))}
                 </div>
                 <h3 className="mt-3 px-2 text-xl font-extrabold">{galleryName(g)}</h3>
