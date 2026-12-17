@@ -21,7 +21,7 @@ const sections = [
 export default function ParentsPage() {
   return (
     <>
-      <PageHero photo={pagePhotos.parents.photo} photoAlt={pagePhotos.parents.alt} eyebrow="Parents place" title="Everything you need for a great summer">
+      <PageHero photo={pagePhotos.parents.photo} photoAlt={pagePhotos.parents.alt} photoPosition={pagePhotos.parents.position} eyebrow="Parents place" title="Everything you need for a great summer">
         <p>Dates, rates, busing, forms and who to call. Still have a question? See the <Link href="/parents/faq" className="underline">frequently asked questions</Link>.</p>
       </PageHero>
 

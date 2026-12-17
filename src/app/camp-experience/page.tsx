@@ -15,13 +15,13 @@ export const metadata: Metadata = {
   alternates: { canonical: "/camp-experience" },
 };
 
-// Each photo must match its activity. Overnight Camping has no camp photo yet (Dec 15, 2026), so it shows none.
-const activityPhotos = [photos.zoomedSoccer, photos.swim1, photos.tripGroup3, photos.challah2, photos.reptile1, photos.friends4, photos.crafts, null, photos.challah1];
+// Each photo must match its activity (Swimming and Overnight Camping photos sent by the camp, Dec 16, 2026).
+const activityPhotos = [photos.zoomedSoccer, photos.swimBoys, photos.tripGroup3, photos.challah2, photos.reptile1, photos.friends4, photos.crafts, photos.overnightCamping, photos.challah1];
 
 export default function CampExperiencePage() {
   return (
     <>
-      <PageHero photo={pagePhotos.campExperience.photo} photoAlt={pagePhotos.campExperience.alt} eyebrow="Camp experience" title="There’s never a dull moment at Gan Izzy">
+      <PageHero photo={pagePhotos.campExperience.photo} photoAlt={pagePhotos.campExperience.alt} photoPosition={pagePhotos.campExperience.position} eyebrow="Camp experience" title="There’s never a dull moment at Gan Izzy">
         <p>A range of exciting activities, field trips, swimming, sports, crafts, and workshops, all in a warm and caring environment.</p>
       </PageHero>
 

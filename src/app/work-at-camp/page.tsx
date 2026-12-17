@@ -22,7 +22,7 @@ const whyCit = [
 export default function WorkAtCampPage() {
   return (
     <>
-      <PageHero photo={pagePhotos.work.photo} photoAlt={pagePhotos.work.alt} eyebrow="CITs & work at camp" title="Apply now for an experience of a lifetime!">
+      <PageHero photo={pagePhotos.work.photo} photoAlt={pagePhotos.work.alt} photoPosition={pagePhotos.work.position} eyebrow="CITs & work at camp" title="Apply now for an experience of a lifetime!">
         <p>Join an exceptional staff team creating a safe, fun, and uplifting summer, filled with Jewish pride.</p>
       </PageHero>
 

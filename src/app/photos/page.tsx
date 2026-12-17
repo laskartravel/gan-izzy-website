@@ -14,7 +14,7 @@ export const metadata: Metadata = {
 export default function PhotosPage() {
   return (
     <>
-      <PageHero photo={pagePhotos.photos.photo} photoAlt={pagePhotos.photos.alt} eyebrow="Photos & videos" title="Gan Izzy summers, in pictures">
+      <PageHero photo={pagePhotos.photos.photo} photoAlt={pagePhotos.photos.alt} photoPosition={pagePhotos.photos.position} eyebrow="Photos & videos" title="Gan Izzy summers, in pictures">
         <p>{galleries.reduce((n, g) => n + g.photos.length, 0).toLocaleString()} photos from {galleries.length} seasons of camp.</p>
       </PageHero>
       <section aria-labelledby="galleries-title" className="container-page mt-12">

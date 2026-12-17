@@ -3,10 +3,11 @@
 const old = "https://www.ganizzy.info/media/pdf";
 
 // Last summer's (2026) schedules: copied from the old site's "Summer Schedule 2026" page into
-// public/files/schedules, so each button opens its PDF straight from this site (Dec 10, 2026).
+// public/files/schedules (Dec 10, 2026). Each button opens a picture of that week's schedule, made
+// from its PDF, because phones often download a PDF instead of opening it (Dec 16, 2026).
 const weeks = [1, 2, 3, 4, 5];
-export const mainSchedules = weeks.map((n) => ({ label: `Week ${n}`, href: `/files/schedules/main-camp-week-${n}.pdf` }));
-export const miniSchedules = weeks.map((n) => ({ label: `Week ${n}`, href: `/files/schedules/mini-gan-izzy-week-${n}.pdf` }));
+export const mainSchedules = weeks.map((n) => ({ label: `Week ${n}`, href: `/files/schedules/main-camp-week-${n}.jpg` }));
+export const miniSchedules = weeks.map((n) => ({ label: `Week ${n}`, href: `/files/schedules/mini-gan-izzy-week-${n}.jpg` }));
 
 // Hidden for now at the camp's request (Nov 27, 2026); set to true to show them on the Parents page again.
 export const showDownloads = false;

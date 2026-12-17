@@ -14,7 +14,7 @@ export const metadata: Metadata = {
 export default function FaqPage() {
   return (
     <>
-      <PageHero photo={pagePhotos.faq.photo} photoAlt={pagePhotos.faq.alt} eyebrow="Parents" title="Frequently asked questions" />
+      <PageHero photo={pagePhotos.faq.photo} photoAlt={pagePhotos.faq.alt} photoPosition={pagePhotos.faq.position} eyebrow="Parents" title="Frequently asked questions" />
       <section className="container-page mt-12 max-w-3xl">
         <ul className="space-y-3">
           {faqs.map((f) => (

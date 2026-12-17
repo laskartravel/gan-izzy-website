@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 export default function ScholarshipsPage() {
   return (
     <>
-      <PageHero photo={pagePhotos.scholarships.photo} photoAlt={pagePhotos.scholarships.alt} eyebrow="Scholarships & donations" title="No child should miss out on a summer at Gan Izzy">
+      <PageHero photo={pagePhotos.scholarships.photo} photoAlt={pagePhotos.scholarships.alt} photoPosition={pagePhotos.scholarships.position} eyebrow="Scholarships & donations" title="No child should miss out on a summer at Gan Izzy">
         <p>Scholarships help families with tuition, and your donations make them possible.</p>
       </PageHero>
       <section className="container-page mt-14 grid gap-6 md:grid-cols-2">

@@ -53,15 +53,20 @@ test("the summer countdown says the dates are coming soon until there is a start
   await expect(page.getByRole("timer")).toHaveCount(0);
 });
 
-test("each summer schedule button opens its PDF from this site", async ({ page, request }) => {
+test("each summer schedule button opens that week's schedule picture from this site", async ({ page, request }) => {
   await page.goto("/camp-experience");
-  const buttons = page.locator("#schedules a");
-  await expect(buttons).toHaveCount(10);
-  for (const href of await buttons.evaluateAll((links) => links.map((a) => a.getAttribute("href")))) {
-    const res = await request.get(href!);
-    expect(res.status(), href!).toBe(200);
-    expect(res.headers()["content-type"], href!).toContain("pdf");
+  for (const [camp, file] of [["Main Camp", "main-camp"], ["Mini Gan Izzy (Ages 3–4)", "mini-gan-izzy"]]) {
+    for (const week of [1, 2, 3, 4, 5]) {
+      const button = page.getByRole("link", { name: `${camp} Week ${week} schedule` });
+      await expect(button).toHaveAttribute("href", `/files/schedules/${file}-week-${week}.jpg`);
+      const res = await request.get(`/files/schedules/${file}-week-${week}.jpg`);
+      expect(res.status()).toBe(200);
+      expect(res.headers()["content-type"]).toContain("image/jpeg");
+    }
   }
+  // Clicking a week shows its schedule right away (no download prompt).
+  await page.getByRole("link", { name: "Mini Gan Izzy (Ages 3–4) Week 3 schedule" }).click();
+  await expect(page).toHaveURL(/mini-gan-izzy-week-3\.jpg$/);
 });
 
 test("sitemap and robots list the site", async ({ request }) => {

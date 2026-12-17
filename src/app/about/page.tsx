@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 export default function AboutPage() {
   return (
     <>
-      <PageHero photo={pagePhotos.about.photo} photoAlt={pagePhotos.about.alt} eyebrow="About our camp" title="A day camp for Jewish children, celebrating our traditions">
+      <PageHero photo={pagePhotos.about.photo} photoAlt={pagePhotos.about.alt} photoPosition={pagePhotos.about.position} eyebrow="About our camp" title="A day camp for Jewish children, celebrating our traditions">
         <p>Gan Izzy Day Camp is part of the largest and fastest growing network of Jewish day camps in the world.</p>
       </PageHero>
 

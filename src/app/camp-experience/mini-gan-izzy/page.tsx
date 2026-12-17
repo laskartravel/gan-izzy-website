@@ -34,8 +34,8 @@ export default function MiniGanIzzyPage() {
         </aside>
       </section>
       <section aria-label="Mini Gan Izzy photos" className="container-page mt-14">
-        <ul className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-5">
-          {[photos.miniBoysHug, photos.miniBaking, photos.miniSlide, photos.miniScooterGirl, photos.miniBallBoy].map((ph) => (
+        <ul className="grid grid-cols-2 gap-4 sm:grid-cols-4 lg:grid-cols-7">
+          {[photos.miniBoysHug, photos.miniBaking, photos.miniSlide, photos.miniScooterGirl, photos.miniBallBoy, photos.miniTurtle, photos.miniPuppet].map((ph) => (
             <li key={ph.src}>
               <Image src={ph.src} alt={ph.alt} width={ph.width} height={ph.height} sizes="(min-width: 1024px) 16vw, (min-width: 640px) 33vw, 50vw" className="aspect-[3/4] w-full rounded-2xl object-cover shadow-md" />
             </li>

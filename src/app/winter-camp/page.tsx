@@ -21,7 +21,7 @@ export default function WinterCampPage() {
   ];
   return (
     <>
-      <PageHero photo={pagePhotos.winter.photo} photoAlt={pagePhotos.winter.alt} eyebrow="Year-round fun" title={`${winter.name}: three days, three amazing adventures`}>
+      <PageHero photo={pagePhotos.winter.photo} photoAlt={pagePhotos.winter.alt} photoPosition={pagePhotos.winter.position} eyebrow="Year-round fun" title={`${winter.name}: three days, three amazing adventures`}>
         <p>Adventure, friendships, and Gan Izzy spirit, all winter long!</p>
       </PageHero>
       <section className="container-page mt-16">
