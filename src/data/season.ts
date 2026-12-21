@@ -1,7 +1,7 @@
 // Dates, hours and prices for the current season, copied word for word from the old
 // "Dates & Rates", "Transportation & Pre/After Care" and "Refer a Friend" pages.
 // Summer 2027 dates, sessions and prices confirmed by Rabbi Lezell (Dec 17, 2026): the prices stay
-// the same as Summer 2026. Camp is closed Monday, July 5 (Independence Day observed).
+// the same as Summer 2026. (Dec 21: no note about the July 5 closing on the site, at the camp's request.)
 
 export const season = {
   name: "Summer 2027",

@@ -5,7 +5,7 @@ import { phoneDisplay, phoneHref, site } from "@/site.config";
 
 export const metadata: Metadata = {
   title: "Scholarships & Donations",
-  description: "Scholarships help families send their children to Gan Izzy Day Camp. Apply for a scholarship, or donate so another child can have a summer at camp.",
+  description: "Scholarships help families send their children to Gan Izzy Day Camp. How to ask for a scholarship, and how to donate so another child can have a summer at camp.",
   alternates: { canonical: "/scholarships" },
 };
 
@@ -17,9 +17,9 @@ export default function ScholarshipsPage() {
       </PageHero>
       <section className="container-page mt-14 grid gap-6 md:grid-cols-2">
         <div className="card">
-          <h2 className="text-2xl font-extrabold">Apply for a scholarship</h2>
+          <h2 className="text-2xl font-extrabold">How scholarships work</h2>
           <p className="mt-2 leading-relaxed text-navy-700">The scholarship fund of the Jewish Federation of Greater Philadelphia enables dozens of children to experience the summer of a lifetime at Gan Izzy Day Camp.</p>
-          <p className="mt-3 leading-relaxed text-navy-700">If you need help with tuition, register using Rate B, then fill out a scholarship application in your parent portal. Questions? Call <a href={phoneHref} className="link">{phoneDisplay}</a> or email <a href={`mailto:${site.email}`} className="link">{site.email}</a>.</p>
+          <p className="mt-3 leading-relaxed text-navy-700">If you need help with tuition, register using Rate B. You’ll have the option to fill out a scholarship application in the Parent Portal when you register. Questions? Call <a href={phoneHref} className="link">{phoneDisplay}</a> or email <a href={`mailto:${site.email}`} className="link">{site.email}</a>.</p>
         </div>
         <div className="card">
           <h2 className="text-2xl font-extrabold">Give a child a summer</h2>

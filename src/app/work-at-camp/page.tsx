@@ -35,7 +35,7 @@ export default function WorkAtCampPage() {
             <p>Positions: Counselor, and Junior Counselor (high school). The application asks about your experience working with children, two references (not relatives), and includes a background check authorization.</p>
           </div>
           <div className="mt-6 flex flex-wrap gap-3">
-            <a href={site.links.staffApplication} className="btn-sun px-7 py-3 text-lg">Staff application</a>
+            <a href={site.links.staffApplication} className="btn-sun px-7 py-3 text-lg">Apply to Work at Camp</a>
             <a href={site.links.staffLogin} className="btn-outline px-7 py-3 text-lg">Staff Login</a>
           </div>
         </div>
@@ -57,7 +57,7 @@ export default function WorkAtCampPage() {
             <div>
               <h3 className="text-xl font-extrabold">Why be a CIT?</h3>
               <ul className="mt-3 space-y-2">{whyCit.map((w) => <li key={w} className="flex gap-2"><span aria-hidden className="text-sun-500">★</span>{w}</li>)}</ul>
-              <a href={site.links.citRegistration} className="btn-navy mt-6">CIT registration</a>
+              <a href={site.links.citRegistration} className="btn-navy mt-6 px-7 py-3 text-lg">Apply to Be a CIT</a>
             </div>
           </div>
         </div>

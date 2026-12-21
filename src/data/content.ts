@@ -1,13 +1,15 @@
 // Camp descriptions, copied from the old www.ganizzy.info pages named above each list
 // (lightly shortened in places; no new facts were added).
 
-// "Our Divisions"
-export const divisions = [
-  { name: "Mini Gan Izzy", group: "Ages 3–4 (must be potty trained)", text: "Created especially for our youngest campers. A gentle introduction to camp life with play-based learning, music and movement, circle time, crafts, outdoor play, and supervised water fun — all in a nurturing and loving environment." },
-  { name: "Transitional Division", group: "Entering Kindergarten (5 years old)", text: "A gentle bridge from preschool to full camp life. Campers explore sports, crafts, swim, and trips while building independence and confidence with extra counselor support." },
-  { name: "Junior Division", group: "Grades 1–2", text: "A well-rounded, high-energy program with sports, creative workshops, swimming, games, and twice-weekly trips. Structured fun led by experienced instructors." },
-  { name: "Senior Division", group: "Grades 3–7", text: "Bigger trips, expanded activities, leadership challenges, and special overnights. Designed to build confidence, teamwork, and unforgettable summer memories." },
+// "Our Divisions". group (the ages) and more (a link to a full page) are optional.
+export const divisions: { name: string; group?: string; text: string; more?: { href: string; label: string } }[] = [
+  { name: "Mini Gan Izzy", group: "Ages 3–4 (must be potty trained)", text: "Created especially for our youngest campers. A gentle introduction to camp life with play-based learning, music and movement, circle time, crafts, outdoor play, and supervised water fun — all in a nurturing and loving environment.", more: { href: "/camp-experience/mini-gan-izzy", label: "More about Mini Gan Izzy" } },
+  { name: "Transitional Division", group: "Entering Kindergarten (5 years old)", text: "A gentle bridge from preschool to full camp life. Campers explore sports, crafts, swim, and age-appropriate trips while building independence and confidence with extra counselor support." },
+  { name: "Junior Division", group: "Grades 1–2", text: "A well-rounded, high-energy program with sports, creative workshops, swimming, games, and age-appropriate trips twice a week. Structured fun led by experienced instructors." },
+  { name: "Senior Division", group: "Grades 3–7", text: "Exciting bigger trips, expanded activities, leadership challenges, and special overnights for older campers in the division." },
   { name: "Pioneer Division", group: "Girls (Age 13)", text: "Leadership-focused program featuring team-building, swimming, trips, overnights, and special projects that strengthen friendships and responsibility." },
+  // No age shown, at the camp's request (Dec 21, 2026).
+  { name: "CIT (Counselor-in-Training)", text: "Build leadership skills, support counselors, and help younger campers make the most of their summer.", more: { href: "/work-at-camp#cit", label: "More about CITs" } },
 ];
 
 // "Activities & Adventures"

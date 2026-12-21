@@ -7,7 +7,7 @@ import { moreNav, nav } from "@/data/nav";
 import { phoneHref, site } from "@/site.config";
 import { Wordmark } from "./wordmark";
 
-// Top of every page: the menu and the two main buttons (Register Now and
+// Top of every page: the logo, the two main buttons and the menu (Register Now and
 // Parent Login). On phones the menu folds into a "Menu" button, but both buttons stay visible.
 export function Header() {
   const [open, setOpen] = useState(false);
@@ -18,28 +18,12 @@ export function Header() {
 
   return (
     <header className="sticky top-0 z-40 bg-white/95 shadow-sm backdrop-blur">
-      <div className="container-page flex h-20 items-center gap-4 lg:h-28">
+      <div className="container-page flex h-20 items-center gap-4 lg:h-28 xl:h-24">
         <Link href="/" aria-label={`${site.name} home`} className="shrink-0 transition hover:scale-105">
           <Wordmark />
         </Link>
 
-        <nav aria-label="Main" className="ml-auto hidden xl:block">
-          <ul className="flex items-center 2xl:gap-1">
-            {nav.map((item) => (
-              <li key={item.href}>
-                <Link
-                  href={item.href}
-                  aria-current={item.href === activeHref ? "page" : undefined}
-                  className="whitespace-nowrap rounded-full px-1.5 py-2 font-display text-[0.95rem] font-semibold 2xl:px-3 2xl:text-[1.05rem] text-navy-800 hover:bg-sky-50 aria-[current=page]:bg-sky-100"
-                >
-                  {item.label}
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </nav>
-
-        <div className="ml-auto flex items-center gap-2 xl:ml-1 2xl:ml-2">
+        <div className="ml-auto flex items-center gap-2">
           <a href={site.links.parentLogin} className="btn-outline hidden whitespace-nowrap px-3.5 py-2 text-sm sm:inline-flex">Parent Login</a>
           <a href={site.links.register} className="btn-sun hidden whitespace-nowrap px-3.5 py-2 text-sm sm:inline-flex">Register Now</a>
           <button
@@ -54,6 +38,23 @@ export function Header() {
         </div>
       </div>
 
+      {/* Computers: the menu has its own row so every page name fits in full (Dec 21, 2026). */}
+      <nav aria-label="Main" className="hidden border-t border-sky-100 xl:block">
+        <ul className="container-page flex items-center justify-between py-1">
+          {nav.map((item) => (
+            <li key={item.href}>
+              <Link
+                href={item.href}
+                aria-current={item.href === activeHref ? "page" : undefined}
+                className="whitespace-nowrap rounded-full px-3 py-2 font-display text-[1.05rem] font-semibold text-navy-800 hover:bg-sky-50 aria-[current=page]:bg-sky-100"
+              >
+                {item.label}
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </nav>
+
       {/* Phones: the two main buttons get their own row so they are always in reach. */}
       <div className="grid grid-cols-2 gap-2 border-t border-sky-100 px-4 py-2 sm:hidden">
         <a href={site.links.register} className="btn-sun py-2 text-sm">Register Now</a>
@@ -61,7 +62,7 @@ export function Header() {
       </div>
 
       {open && (
-        <nav id="phone-menu" aria-label="Main menu" className="border-t border-sky-100 bg-white xl:hidden">
+        <nav id="phone-menu" aria-label="Main menu" className="max-h-[calc(100dvh-8rem)] overflow-y-auto border-t border-sky-100 bg-white xl:hidden">
           <ul className="container-page py-3">
             {[...nav, ...moreNav].map((item) => (
               <li key={item.href}>

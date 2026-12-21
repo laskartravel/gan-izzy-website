@@ -25,9 +25,14 @@ export default function ParentsPage() {
         <p>Dates, rates, busing, forms and who to call. Still have a question? See the <Link href="/parents/faq" className="underline">frequently asked questions</Link>.</p>
       </PageHero>
 
-      <nav aria-label="On this page" className="container-page mt-8">
-        <ul className="flex flex-wrap gap-2">
-          {sections.map(([id, label]) => <li key={id}><a href={`#${id}`} className="inline-block rounded-full bg-white px-4 py-2 text-sm font-bold shadow-sm hover:bg-sky-50">{label}</a></li>)}
+      <nav aria-labelledby="jump-title" className="container-page mt-8">
+        <h2 id="jump-title" className="font-display text-lg font-bold text-navy-900">Jump to a section</h2>
+        <ul className="mt-3 grid grid-cols-2 gap-3 sm:flex sm:flex-wrap">
+          {sections.map(([id, label]) => (
+            <li key={id}>
+              <a href={`#${id}`} className="flex min-h-12 items-center justify-center rounded-2xl border-2 border-navy-800 bg-white px-4 py-3 text-center font-display font-bold text-navy-900 shadow-sm hover:bg-navy-800 hover:text-white">{label} ↓</a>
+            </li>
+          ))}
         </ul>
       </nav>
 
@@ -40,6 +45,9 @@ export default function ParentsPage() {
           <div className="flex flex-col gap-3">
             <a href={site.links.register} className="btn-sun">Register Now</a>
             <a href={site.links.parentLogin} className="btn border-2 border-white text-white hover:bg-white hover:text-navy-900">Parent Login</a>
+            {/* Staff apply separately from camper registration (Rabbi Lezell, Dec 21, 2026). */}
+            <p className="mt-2 border-t border-white/40 pt-3 text-sm font-bold text-white">Staff: looking for a job at camp?</p>
+            <a href={site.links.staffApplication} className="btn bg-navy-800 text-white hover:bg-navy-900">Apply to Work at Camp</a>
           </div>
         </div>
       </section>
@@ -48,7 +56,7 @@ export default function ParentsPage() {
         <p className="eyebrow">Dates &amp; rates</p>
         <h2 id="rates-title" className="section-title">{season.name}</h2>
         <p className="mt-4 rounded-2xl border-2 border-sun-400 bg-sun-300/40 p-4 font-semibold">
-          These are the {season.name} rates. Camp is closed Monday, July 5, for the Independence Day holiday.
+          These are the {season.name} rates.
         </p>
         <dl className="mt-6 grid gap-4 sm:grid-cols-3">
           <div className="card"><dt className="text-sm font-bold uppercase tracking-wider text-sky-700">Summer dates</dt><dd className="mt-1 font-display text-2xl font-extrabold">{season.dates}</dd></div>

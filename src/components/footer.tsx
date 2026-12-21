@@ -14,7 +14,7 @@ export function Footer() {
             Gan Izzy summer day camp of Bucks County offers a range of exciting activities, field trips, swimming, sports, crafts, and workshops all in a warm and caring environment.
           </p>
           <address className="mt-5 not-italic leading-relaxed">
-            {site.building}
+            {site.affiliate.name}
             <br />
             {addressLine}
             <br />

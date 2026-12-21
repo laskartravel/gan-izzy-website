@@ -26,6 +26,7 @@ const divisionCards = [
   { photo: photos.friends5, position: "center 0%", color: "bg-emerald-600" },
   { photo: photos.seniorThreeGirls, position: "center 30%", color: "bg-sky-600" },
   { photo: photos.pioneerFourGirls, position: "center 5%", color: "bg-purple-600" },
+  { photo: photos.lifeVests, position: "center 62%", color: "bg-teal-600" },
 ];
 
 export default function CampExperiencePage() {
@@ -90,11 +91,11 @@ export default function CampExperiencePage() {
               <Image src={divisionCards[i].photo.src} alt={divisionCards[i].photo.alt} width={divisionCards[i].photo.width} height={divisionCards[i].photo.height} sizes="(min-width: 1024px) 330px, (min-width: 640px) 50vw, 100vw" className="aspect-[2/1] w-full object-cover" style={{ objectPosition: divisionCards[i].position }} />
               <div className={`${divisionCards[i].color} px-5 py-3 text-white`}>
                 <h3 className="text-xl font-extrabold text-white">{d.name}</h3>
-                <p className="font-bold">{d.group}</p>
+                {d.group && <p className="font-bold">{d.group}</p>}
               </div>
               <div className="p-5">
                 <p className="text-[0.95rem] leading-relaxed text-navy-700">{d.text}</p>
-                {d.name === "Mini Gan Izzy" && <Link href="/camp-experience/mini-gan-izzy" className="btn-sun mt-4">More about Mini Gan Izzy →</Link>}
+                {d.more && <Link href={d.more.href} className="btn-sun mt-4">{d.more.label} →</Link>}
               </div>
             </li>
           ))}

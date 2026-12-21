@@ -23,6 +23,18 @@ test("Register Now and Parent Login are in the header on a computer", async ({ p
   await expect(page.locator("footer").getByRole("link", { name: "Staff Applications" })).toBeVisible();
 });
 
+test("the top menu links to Scholarships and CITs, and the CIT card leads to the CIT application", async ({ page }) => {
+  await page.setViewportSize({ width: 1280, height: 900 });
+  await page.goto("/camp-experience");
+  const menu = page.getByRole("navigation", { name: "Main" });
+  await expect(menu.getByRole("link", { name: "Scholarships & Donations" })).toBeVisible();
+  await expect(menu.getByRole("link", { name: "CITs & Work at Camp" })).toBeVisible();
+  await expect(page.locator("header").getByRole("link", { name: "Register Now" })).toBeInViewport();
+  await page.getByRole("link", { name: "More about CITs" }).click();
+  await expect(page).toHaveURL(/\/work-at-camp#cit$/);
+  await expect(page.getByRole("link", { name: "Apply to Be a CIT" })).toBeVisible();
+});
+
 test("on a phone both buttons stay visible and the menu opens", async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto("/");
