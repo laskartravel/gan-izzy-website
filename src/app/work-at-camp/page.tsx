@@ -40,8 +40,8 @@ export default function WorkAtCampPage() {
           </div>
         </div>
         <div className="relative mx-auto h-80 w-full max-w-sm">
-          <Snapshot photo={photos.waterpark3} tilt={-5} className="absolute left-0 top-0 w-52" />
-          <Snapshot photo={photos.friends3} tilt={5} className="absolute bottom-0 right-0 w-52" />
+          <Snapshot photo={photos.citWaterparkGroup} tilt={-5} className="absolute left-0 top-0 w-52" />
+          <Snapshot photo={photos.citPoolBeachBall} tilt={5} className="absolute bottom-0 right-0 w-52" />
         </div>
       </section>
 

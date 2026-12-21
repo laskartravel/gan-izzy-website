@@ -62,6 +62,8 @@ export const photos = {
   miniTurtle: p("mini-turtle", "A Mini Gan Izzy boy gently petting a turtle", 750, 1000),
   transitionalPoolBoy: p("transitional-pool-boy", "A smiling young camper in a life vest swimming with pool noodles", 1200, 900),
   seniorThreeGirls: p("senior-three-girls", "Three smiling campers in blue Camp Gan Izzy shirts, arms around each other", 1200, 900),
+  citWaterparkGroup: p("cit-waterpark-group", "Smiling girls in Camp Gan Izzy shirts with their counselors at a water park", 1200, 872),
+  citPoolBeachBall: p("cit-pool-beach-ball", "A smiling counselor tossing a beach ball to campers in the pool", 1200, 1002),
   pioneerFourGirls: p("pioneer-four-girls", "Four smiling campers in Playa Raya shirts by the pool, making peace signs", 1200, 800),
   miniPuppet: p("mini-puppet", "A Mini Gan Izzy girl showing the sock puppet she made", 900, 1200),
 };
