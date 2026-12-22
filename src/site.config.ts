@@ -30,12 +30,13 @@ export const site = {
     parentLogin: `${portal}/login`,
     // CITs register in the portal: the parent registers their daughter and chooses CIT (Dec 21, 2026).
     citRegistration: `${portal}/signup`,
+    // The scholarship donation page, in the portal because it takes cards through Square (Dec 22, 2026).
+    scholarshipDonation: `${portal}/donate`,
     staffLogin: `${portal}/login`,
     // CONFIRM: these still live on the old ChabadOne site. If ganizzy.info moves to this website,
     // they stop working, so they need a new home first (see docs/REMAINING.md).
     staffApplication: "https://www.ganizzy.info/templates/articlecco_cdo/aid/4214439/jewish/Staff-Member-Application.htm",
     winterRegistration: "https://www.ganizzy.info/templates/articlecco_cdo/aid/6710733/jewish/Winter-Day-Camp-Registration-2026.htm",
-    scholarshipDonation: "https://www.ganizzy.info/templates/articlecco_cdo/aid/4160767/jewish/Scholarship-Donation.htm",
     hebrewSchool: "http://funhebrewschool.com",
   },
 
