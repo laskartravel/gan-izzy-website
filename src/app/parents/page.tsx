@@ -56,7 +56,7 @@ export default function ParentsPage() {
         <p className="eyebrow">Dates &amp; rates</p>
         <h2 id="rates-title" className="section-title">{season.name}</h2>
         <p className="mt-4 rounded-2xl border-2 border-sun-400 bg-sun-300/40 p-4 font-semibold">
-          These are the {season.name} rates.
+          Prices include kosher lunch, snack, and trips.
         </p>
         <dl className="mt-6 grid gap-4 sm:grid-cols-3">
           <div className="card"><dt className="text-sm font-bold uppercase tracking-wider text-sky-700">Summer dates</dt><dd className="mt-1 font-display text-2xl font-extrabold">{season.dates}</dd></div>
@@ -96,6 +96,7 @@ export default function ParentsPage() {
               <li key={t.name} className="card"><h3 className="text-xl font-extrabold">{t.name}</h3><p className="mt-1 font-semibold text-sky-700">{t.price}</p><p className="mt-1 text-navy-700">{t.details}</p></li>
             ))}
           </ul>
+          <p className="mt-4 rounded-2xl border-2 border-sun-400 bg-sun-300/40 p-4 font-semibold">{season.bonusWeekBus}</p>
           <p className="mt-4 text-navy-700">Transportation is available from most locations. Please call <a href={phoneHref} className="link">{phoneDisplay}</a> or email <a href={`mailto:${site.email}`} className="link">{site.email}</a> to see if we offer busing from your area.</p>
         </div>
         <div>

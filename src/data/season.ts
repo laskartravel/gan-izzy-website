@@ -13,7 +13,10 @@ export const season = {
     { session: "Session 1", dates: "June 21 – July 2 (two weeks)", rateA: "$790", rateB: "$620" },
     { session: "Session 2", dates: "July 6 – July 23 (three weeks)", rateA: "$1,185", rateB: "$930" },
     { session: "Weekly Option", dates: "Any week", rateA: "$395 / week", rateB: "$310 / week" },
+    // Added Dec 21, 2026 (Rabbi Lezell). Not part of Full Summer.
+    { session: "Bonus Week", dates: "July 26 – July 30 (only accepting 80 campers)", rateA: "$395", rateB: "$310" },
   ],
+  bonusWeekBus: "Bonus Week (July 26 – July 30): there is limited bus transportation. Please contact the office.",
   rateA:
     "Rate A reflects the true cost of camp and choosing this tier helps us stretch scholarship funds, so more children can experience camp. If you are able to pay this amount, please do so — thank you!",
   rateB:

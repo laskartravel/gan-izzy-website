@@ -18,6 +18,8 @@ export const site = {
   fax: "215-497-9929",
   emergencyCell: "215-667-1041",
   email: "rl@jewishcenter.info",
+  // Where the Contact and Schedule a Tour forms are emailed (Rabbi Lezell, Dec 21, 2026).
+  formsTo: "rabbilezell@gmail.com",
   director: "Mendy Lezell",
   taxId: "22-3837750", // Tax ID Number page
   affiliate: { name: "Lubavitch of Bucks County", url: "http://jewishcenter.com" }, // footer logo link
@@ -26,11 +28,12 @@ export const site = {
     // The registration and payments portal (a separate project). Verified: these pages exist.
     register: `${portal}/signup`,
     parentLogin: `${portal}/login`,
+    // CITs register in the portal: the parent registers their daughter and chooses CIT (Dec 21, 2026).
+    citRegistration: `${portal}/signup`,
     staffLogin: `${portal}/login`,
     // CONFIRM: these still live on the old ChabadOne site. If ganizzy.info moves to this website,
     // they stop working, so they need a new home first (see docs/REMAINING.md).
     staffApplication: "https://www.ganizzy.info/templates/articlecco_cdo/aid/4214439/jewish/Staff-Member-Application.htm",
-    citRegistration: "https://www.ganizzy.info/templates/articlecco_cdo/aid/5762252/jewish/CIT-Summer-Day-Camp-Registration.htm",
     winterRegistration: "https://www.ganizzy.info/templates/articlecco_cdo/aid/6710733/jewish/Winter-Day-Camp-Registration-2026.htm",
     scholarshipDonation: "https://www.ganizzy.info/templates/articlecco_cdo/aid/4160767/jewish/Scholarship-Donation.htm",
     hebrewSchool: "http://funhebrewschool.com",

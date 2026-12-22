@@ -17,7 +17,7 @@ async function submit(kind: FormKind, data: FormData): Promise<FormState> {
     return { status: "error", message: cantSend, problems: {}, values };
   }
   const { subject, html } = officeEmail(kind, values);
-  const sent = await sendEmail({ to: process.env.CONTACT_TO ?? site.email, replyTo: values.email, subject, html });
+  const sent = await sendEmail({ to: process.env.CONTACT_TO ?? site.formsTo, replyTo: values.email, subject, html });
   if (!sent) return { status: "error", message: cantSend, problems: {}, values };
   return { status: "sent", message: kind === "tour" ? "Thank you! We’ll be in touch to set up your tour." : "Thank you! Your message was sent to the camp office.", problems: {}, values: {} };
 }

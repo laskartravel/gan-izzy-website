@@ -37,6 +37,7 @@ export default function WorkAtCampPage() {
           <div className="mt-6 flex flex-wrap gap-3">
             <a href={site.links.staffApplication} className="btn-sun px-7 py-3 text-lg">Apply to Work at Camp</a>
             <a href={site.links.staffLogin} className="btn-outline px-7 py-3 text-lg">Staff Login</a>
+            <a href={site.links.citRegistration} className="btn-navy px-7 py-3 text-lg">Apply to Be a CIT</a>
           </div>
         </div>
         <div className="relative mx-auto h-80 w-full max-w-sm">
@@ -58,6 +59,7 @@ export default function WorkAtCampPage() {
               <h3 className="text-xl font-extrabold">Why be a CIT?</h3>
               <ul className="mt-3 space-y-2">{whyCit.map((w) => <li key={w} className="flex gap-2"><span aria-hidden className="text-sun-500">★</span>{w}</li>)}</ul>
               <a href={site.links.citRegistration} className="btn-navy mt-6 px-7 py-3 text-lg">Apply to Be a CIT</a>
+              <p className="mt-3 text-sm text-navy-700">Opens the Parent Portal. Parents create an account (or log in), register their daughter, and choose CIT.</p>
             </div>
           </div>
         </div>

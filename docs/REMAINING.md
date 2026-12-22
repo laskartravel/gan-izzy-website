@@ -7,7 +7,7 @@
 
 ## Must happen before www.ganizzy.info points to the new site
 When the domain moves, **every page of the old ChabadOne site stops working**, including these forms that the new site still links to:
-- Staff Member Application, CIT registration, Winter Day Camp registration
+- Staff Member Application, Winter Day Camp registration (CIT registration moved to the portal, Dec 21, 2026)
 - Scholarship application, Scholarship donation, T-shirt/swim-shirt order, Pay Online
 
 For each: move it into the portal (simplest for registration, payments and T-shirts), or keep the old site reachable at another address and update the links in `src/site.config.ts`.
