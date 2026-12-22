@@ -127,7 +127,7 @@ export default function ParentsPage() {
           <ul className="mt-5 grid gap-3 sm:grid-cols-3">
             {season.referral.map((r) => <li key={r.when} className="rounded-2xl bg-white p-4"><p className="font-display text-lg font-extrabold">{r.discount}</p><p className="text-sm">{r.when}</p></li>)}
           </ul>
-          <p className="mt-5 max-w-3xl">When your friend registers, they write “Refer a Friend” and your name in the “How did you hear about us?” question. You and your friend must each register for at least one full camp session (Session 1 or Session 2) to receive $50 off each. A one-week registration does not qualify. The referred family must be new to Gan Izzy; discounts are per family, not per child, and can’t be added after registration. Summer camp only.</p>
+          <p className="mt-5 max-w-3xl">When your friend registers, they write “Refer a Friend” and your name in the “How did you hear about us?” question. You and your friend must each register for at least one full camp session (Session 1 or Session 2) to receive $50 off each. A one-week registration does not qualify. The referred family must be new to Gan Izzy; discounts are per family, not per child, and can’t be added after registration. Summer camp only; CIT registrations don’t qualify.</p>
         </div>
       </section>
 
