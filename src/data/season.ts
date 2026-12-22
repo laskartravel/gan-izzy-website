@@ -16,7 +16,7 @@ export const season = {
     // Added Dec 21, 2026 (Rabbi Lezell). Not part of Full Summer.
     { session: "Bonus Week", dates: "July 26 – July 30 (only accepting 80 campers)", rateA: "$395", rateB: "$310" },
   ],
-  bonusWeekBus: "Bonus Week (July 26 – July 30): there is limited bus transportation. Please contact the office.",
+  bonusWeekBus: "Bonus Week (July 26 – July 30): there is limited bus transportation. Request it in the Parent Portal; the office will confirm availability.",
   rateA:
     "Rate A reflects the true cost of camp and choosing this tier helps us stretch scholarship funds, so more children can experience camp. If you are able to pay this amount, please do so — thank you!",
   rateB:
