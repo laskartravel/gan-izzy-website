@@ -5,11 +5,13 @@
 
 export const season = {
   name: "Summer 2027",
-  dates: "June 21 – July 23, 2027",
+  dates: "June 21 – July 30, 2027", // with the Bonus Week (Rabbi Lezell, Dec 22)
   hours: "9:00 AM – 3:30 PM",
   registrationFee: "$60 non-refundable registration fee per camper",
   rates: [
-    { session: "Full Summer", dates: "June 21 – July 23", rateA: "$1,975", rateB: "$1,550" },
+    // Dec 22, 2026 (Rabbi Lezell): Full Summer + Bonus Week first.
+    { session: "Full Summer + Bonus Week", dates: "June 21 – July 30 (6 weeks; limited space for Bonus Week)", rateA: "$2,370", rateB: "$1,860" },
+    { session: "Full Summer", dates: "June 21 – July 23 (5 weeks)", rateA: "$1,975", rateB: "$1,550" },
     { session: "Session 1", dates: "June 21 – July 2 (two weeks)", rateA: "$790", rateB: "$620" },
     { session: "Session 2", dates: "July 6 – July 23 (three weeks)", rateA: "$1,185", rateB: "$930" },
     { session: "Weekly Option", dates: "Any week", rateA: "$395 / week", rateB: "$310 / week" },
