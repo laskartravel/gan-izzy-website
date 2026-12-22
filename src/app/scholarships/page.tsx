@@ -18,7 +18,7 @@ export default function ScholarshipsPage() {
       <section className="container-page mt-14 grid gap-6 md:grid-cols-2">
         <div className="card">
           <h2 className="text-2xl font-extrabold">How scholarships work</h2>
-          <p className="mt-2 leading-relaxed text-navy-700">The scholarship fund of the Jewish Federation of Greater Philadelphia enables dozens of children to experience the summer of a lifetime at Gan Izzy Day Camp.</p>
+          <p className="mt-2 leading-relaxed text-navy-700">The Scholarship Fund of Gan Izzy Day Camp and the Jewish Federation of Greater Philadelphia enables dozens of children to experience the summer of a lifetime at Gan Izzy Day Camp.</p>
           <p className="mt-3 leading-relaxed text-navy-700">If you need help with tuition, register using Rate B. You’ll have the option to fill out a scholarship application in the Parent Portal when you register. Questions? Call <a href={phoneHref} className="link">{phoneDisplay}</a> or email <a href={`mailto:${site.email}`} className="link">{site.email}</a>.</p>
         </div>
         <div className="card">
