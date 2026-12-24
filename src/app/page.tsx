@@ -1,6 +1,8 @@
 import Image from "next/image";
 import Link from "next/link";
 import { Countdown } from "@/components/countdown";
+import { SummerCards } from "@/components/summer-cards";
+import { BenefitsStrip } from "@/components/benefits-strip";
 import { HeroSlider } from "@/components/hero-slider";
 import { heroSlides } from "@/data/hero-slides";
 import { Snapshot } from "@/components/snapshot";
@@ -24,16 +26,26 @@ const highlights = [
   { ...activities[8], photo: photos.challahGroup },
 ];
 
+// Built again at most every hour, so the Early Bird card goes away by itself after the deadline.
+export const revalidate = 3600;
+
 export default function HomePage() {
   return (
     <>
       {heroSlides.length >= 2 ? <SlidesHero /> : <Hero />}
-      <section aria-labelledby="next-up" className="container-page relative z-10 -mt-10 mx-auto max-w-3xl">
-        <h2 id="next-up" className="sr-only">Coming up</h2>
-        <Countdown {...site.summerCountdown} tone="sun" link={{ href: "/parents#dates-rates", text: "Dates & rates" }} />
+      {/* Under the photos: the countdown, three summer cards, then the parent benefits (Rabbi Lezell, Dec 24). */}
+      <section aria-labelledby="next-up" className="container-page mt-4 space-y-5">
+        <h2 id="next-up" className="sr-only">Summer 2027</h2>
+        <div className="mx-auto max-w-5xl">
+          <Countdown {...site.summerCountdown} />
+        </div>
+        <SummerCards showEarlyBird={Date.now() < new Date(season.earlyBirdCardEnds).getTime()} />
+        <div className="mx-auto max-w-6xl">
+          <BenefitsStrip />
+        </div>
       </section>
 
-      <section aria-labelledby="days" className="container-page mt-24">
+      <section aria-labelledby="days" className="container-page mt-16">
         <p className="eyebrow">Every day at Gan Izzy</p>
         <h2 id="days" className="section-title max-w-2xl">Much more than a break from the school routine</h2>
         <ul className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
@@ -144,9 +156,9 @@ export default function HomePage() {
 function SlidesHero() {
   return (
     <HeroSlider slides={heroSlides}>
-      <h1 className="max-w-3xl text-5xl font-extrabold leading-[1.02] text-white drop-shadow sm:text-6xl lg:text-7xl">Fun and friendship that last forever</h1>
-      <p className="mt-5 max-w-xl text-xl font-semibold leading-relaxed text-white drop-shadow">{site.tagline}</p>
-      <div className="mt-8 flex flex-wrap gap-3">
+      <h1 className="max-w-md text-4xl font-extrabold leading-[1.05] text-white drop-shadow sm:text-5xl">Fun and friendship that last forever</h1>
+      <p className="mt-4 max-w-sm text-lg font-semibold leading-relaxed text-white drop-shadow">{site.tagline}</p>
+      <div className="mt-6 flex flex-wrap gap-3">
         <a href={site.links.register} className="btn-sun px-7 py-3 text-lg">Register Now</a>
         <Link href="/contact#tour" className="btn border-2 border-white px-7 py-3 text-lg text-white hover:bg-white hover:text-navy-900">Schedule a tour</Link>
       </div>

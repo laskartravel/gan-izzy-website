@@ -23,6 +23,9 @@ export const season = {
     "Rate A reflects the true cost of camp and choosing this tier helps us stretch scholarship funds, so more children can experience camp. If you are able to pay this amount, please do so — thank you!",
   rateB:
     "Rate B is subsidized and made possible through generous donors. This option makes camp accessible to more families. Please, choose this rate if you feel this is right for your family.",
+  // The home page's Early Bird card shows until the end of the deadline day, Eastern time
+  // (Rabbi Lezell, Dec 24): from Feb 16, 2027 it is gone.
+  earlyBirdCardEnds: "2027-02-16T00:00:00-05:00",
   earlyBird:
     "Save 5% when registering for a full session by February 15. The Early Bird discount does not apply to Bonus Week. If you change your child’s session selection after February 15, the Early Bird discount will no longer apply.",
   care: [

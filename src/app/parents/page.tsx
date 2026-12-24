@@ -99,7 +99,7 @@ export default function ParentsPage() {
           <p className="mt-4 rounded-2xl border-2 border-sun-400 bg-sun-300/40 p-4 font-semibold">{season.bonusWeekBus}</p>
           <p className="mt-4 text-navy-700">Transportation is available from most locations. Please call <a href={phoneHref} className="link">{phoneDisplay}</a> or email <a href={`mailto:${site.email}`} className="link">{site.email}</a> to see if we offer busing from your area.</p>
         </div>
-        <div>
+        <div id="care" className="scroll-mt-32">
           <p className="eyebrow">Pre-care &amp; after-care</p>
           <h2 className="section-title">Longer days</h2>
           <ul className="mt-6 space-y-4">

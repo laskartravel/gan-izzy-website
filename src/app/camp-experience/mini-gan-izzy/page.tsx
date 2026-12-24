@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import Link from "next/link";
 import { PageHero } from "@/components/page-hero";
 import { pagePhotos } from "@/data/page-photos";
 import { photos } from "@/data/photos";
@@ -24,14 +25,11 @@ export default function MiniGanIzzyPage() {
           <p>At Mini Gan Izzy, we proudly build strong Jewish pride from the very beginning. Through songs, stories, Shabbat celebrations, Mitzvah projects, and joyful Jewish traditions, children develop a love for their heritage in a fun and meaningful way.</p>
           <p>Mini Gan Izzy campers enjoy professional instructors, engaging specialty activities, and carefully adapted versions of the exciting programs Gan Izzy is known for, all tailored just for their age group. With our experienced, caring, and attentive counselors, your child will feel supported, secure, and excited to come back each day.</p>
         </div>
-        <aside className="card self-start">
-          <h2 className="text-2xl font-extrabold">Good to know</h2>
-          <ul className="mt-3 list-disc space-y-2 pl-5 text-navy-700">
-            <li>Ages 3 &amp; 4, must be potty trained.</li>
-            <li>Please send a change of clothing in a ziplock bag.</li>
-          </ul>
-          <a href={site.links.register} className="btn-sun mt-6 w-full">Register for Mini Gan Izzy</a>
-        </aside>
+        {/* Dec 24 (Rabbi Lezell): no "Good to know" box; the age and potty training are in the header. */}
+        <div className="flex flex-col gap-4 self-start">
+          <a href={site.links.register} className="btn-sun w-full">Register for Mini Gan Izzy</a>
+          <Link href="/parents#dates-rates" className="btn-outline w-full">View Dates, Rates &amp; Daily Hours</Link>
+        </div>
       </section>
       <section aria-label="Mini Gan Izzy photos" className="container-page mt-14">
         <ul className="grid grid-cols-2 gap-4 sm:grid-cols-4 lg:grid-cols-7">
