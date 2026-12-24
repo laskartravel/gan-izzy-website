@@ -34,15 +34,17 @@ export default function HomePage() {
     <>
       {heroSlides.length >= 2 ? <SlidesHero /> : <Hero />}
       {/* Under the photos: the countdown, three summer cards, then the parent benefits (Rabbi Lezell, Dec 24). */}
-      <section aria-labelledby="next-up" className="container-page mt-4 space-y-5">
+      {/* Sizes from the camp's 1,448-pixel-wide design: countdown 1,238 wide, cards 324 wide,
+          benefits strip 1,386 wide; 26 px above the cards and 18 below. */}
+      <section aria-labelledby="next-up" className="mx-auto mt-4 max-w-[1386px] px-4">
         <h2 id="next-up" className="sr-only">Summer 2027</h2>
-        <div className="mx-auto max-w-5xl">
+        <div className="mx-auto max-w-[1238px]">
           <Countdown {...site.summerCountdown} />
         </div>
-        <SummerCards showEarlyBird={Date.now() < new Date(season.earlyBirdCardEnds).getTime()} />
-        <div className="mx-auto max-w-6xl">
-          <BenefitsStrip />
+        <div className="mb-[18px] mt-[26px]">
+          <SummerCards showEarlyBird={Date.now() < new Date(season.earlyBirdCardEnds).getTime()} />
         </div>
+        <BenefitsStrip />
       </section>
 
       <section aria-labelledby="days" className="container-page mt-16">
