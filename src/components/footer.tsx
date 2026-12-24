@@ -6,7 +6,7 @@ import { Wordmark } from "./wordmark";
 export function Footer() {
   const year = new Date().getFullYear();
   return (
-    <footer className="mt-24 bg-sky-500 text-white">
+    <footer className="mt-24 bg-sky-500 text-white print:hidden">
       <div className="container-page grid gap-10 py-14 md:grid-cols-[1.4fr_1fr_1fr]">
         <div>
           <Wordmark large light />

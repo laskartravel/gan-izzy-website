@@ -24,7 +24,7 @@ export const season = {
   rateB:
     "Rate B is subsidized and made possible through generous donors. This option makes camp accessible to more families. Please, choose this rate if you feel this is right for your family.",
   earlyBird:
-    "Save 5% when registering for a full session by February 15. If you change your child’s session selection after February 15, the Early Bird discount will no longer apply.",
+    "Save 5% when registering for a full session by February 15. The Early Bird discount does not apply to Bonus Week. If you change your child’s session selection after February 15, the Early Bird discount will no longer apply.",
   care: [
     { name: "Pre-Care", time: "From 8:00 AM", price: "$6/day paid in advance per week, or $7/day pay as you go" },
     { name: "After-Care", time: "Until 4:30 PM", price: "$6/day paid in advance per week, or $7/day pay as you go" },

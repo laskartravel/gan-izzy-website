@@ -17,7 +17,7 @@ export function Header() {
   const activeHref = nav.filter((n) => path === n.href || path.startsWith(`${n.href}/`)).sort((a, b) => b.href.length - a.href.length)[0]?.href;
 
   return (
-    <header className="sticky top-0 z-40 bg-white/95 shadow-sm backdrop-blur">
+    <header className="sticky top-0 z-40 bg-white/95 shadow-sm backdrop-blur print:hidden">
       <div className="container-page flex h-20 items-center gap-4 lg:h-28 xl:h-24">
         <Link href="/" aria-label={`${site.name} home`} className="shrink-0 transition hover:scale-105">
           <Wordmark />

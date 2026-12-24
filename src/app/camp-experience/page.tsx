@@ -41,7 +41,7 @@ export default function CampExperiencePage() {
           <p className="eyebrow">Weekly schedules</p>
           <h2 id="schedules-title" className="section-title">Summer schedules</h2>
           <p className="mt-3 max-w-2xl text-lg text-navy-700">Take a look at last summer’s schedules to get a feel for what your child can look forward to at Gan Izzy.</p>
-          <p className="mt-3 text-lg font-bold text-navy-900">Click on a week to open its schedule.</p>
+          <p className="mt-3 text-lg font-bold text-navy-900">Click on a week to open its schedule. You can print it from there.</p>
           <div className="mt-6 grid gap-6 md:grid-cols-2">
             {[{ title: "Main Camp", list: mainSchedules }, { title: "Mini Gan Izzy (Ages 3–4)", list: miniSchedules }].map((g) => (
               <div key={g.title}>
