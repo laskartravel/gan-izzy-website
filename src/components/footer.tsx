@@ -41,7 +41,6 @@ export function Footer() {
             <li><a href={site.links.parentLogin} className="hover:text-white hover:underline">Parent Login</a></li>
             <li><a href={site.links.staffApplication} className="hover:text-white hover:underline">Staff Applications</a></li>
             <li><Link href="/work-at-camp" className="hover:text-white hover:underline">CITs &amp; Work at Camp</Link></li>
-            <li><a href={site.links.staffLogin} className="hover:text-white hover:underline">Staff Login</a></li>
           </ul>
         </div>
       </div>

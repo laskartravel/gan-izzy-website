@@ -32,7 +32,6 @@ export const site = {
     citRegistration: `${portal}/signup`,
     // The scholarship donation page, in the portal because it takes cards through Square (Dec 22, 2026).
     scholarshipDonation: `${portal}/donate`,
-    staffLogin: `${portal}/login`,
     // CONFIRM: these still live on the old ChabadOne site. If ganizzy.info moves to this website,
     // they stop working, so they need a new home first (see docs/REMAINING.md).
     staffApplication: "https://www.ganizzy.info/templates/articlecco_cdo/aid/4214439/jewish/Staff-Member-Application.htm",
