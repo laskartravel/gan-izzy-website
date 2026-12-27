@@ -12,7 +12,7 @@ import { Wordmark } from "./wordmark";
 export function Header() {
   const [open, setOpen] = useState(false);
   const path = usePathname();
-  useEffect(() => setOpen(false), [path]); // close the phone menu after choosing a page
+  useEffect(() => setOpen(false), [path]); // close the phone menu on back/forward too (a tap closes it right away, Dec 27)
   // The menu item for this page: the longest one the address starts with (Mini Gan Izzy, not Camp Experience).
   const activeHref = nav.filter((n) => path === n.href || path.startsWith(`${n.href}/`)).sort((a, b) => b.href.length - a.href.length)[0]?.href;
 
@@ -66,7 +66,7 @@ export function Header() {
           <ul className="container-page py-3">
             {[...nav, ...moreNav].map((item) => (
               <li key={item.href}>
-                <Link href={item.href} className="block rounded-xl px-3 py-3 font-display text-lg font-semibold hover:bg-sky-50">
+                <Link href={item.href} onClick={() => setOpen(false)} className="block rounded-xl px-3 py-3 font-display text-lg font-semibold hover:bg-sky-50">
                   {item.label}
                 </Link>
               </li>

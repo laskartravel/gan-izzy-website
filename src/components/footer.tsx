@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { moreNav, nav } from "@/data/nav";
 import { addressLine, phoneDisplay, phoneHref, site } from "@/site.config";
@@ -13,9 +14,9 @@ export function Footer() {
           <p className="mt-4 max-w-sm leading-relaxed">
             Gan Izzy summer day camp of Bucks County offers a range of exciting activities, field trips, swimming, sports, crafts, and workshops all in a warm and caring environment.
           </p>
-          <address className="mt-5 not-italic leading-relaxed">
-            {site.affiliate.name}
-            <br />
+          {/* The camp's own artwork, on the same blue as the footer (Rabbi Lezell, Dec 27). */}
+          <Image src="/lubavitch-division.jpg" alt={`A Division of ${site.affiliate.name}`} width={1104} height={180} unoptimized className="mt-6 h-auto w-80 max-w-full" />
+          <address className="mt-3 not-italic leading-relaxed">
             {addressLine}
             <br />
             <a href={phoneHref} className="text-white hover:underline">{phoneDisplay}</a>
