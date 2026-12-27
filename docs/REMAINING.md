@@ -2,12 +2,12 @@
 
 ## Needs your answer
 - The items in `docs/UNVERIFIED.md`, especially the 2027 dates and rates and the countdown date.
-- Confirm the portal addresses: Register Now → https://gan-izzy-portal.vercel.app/signup, Parent Login and Staff Login → https://gan-izzy-portal.vercel.app/login. Moving the portal to a camp domain (e.g. register.ganizzy.info) only means changing `NEXT_PUBLIC_PORTAL_URL`.
+- Confirm the portal addresses: Register Now → https://gan-izzy-portal.vercel.app/signup, Parent Login → https://gan-izzy-portal.vercel.app/login, Staff Member Application → https://gan-izzy-portal.vercel.app/staff-application. Moving the portal to a camp domain (e.g. register.ganizzy.info) only means changing `NEXT_PUBLIC_PORTAL_URL`.
 - Larger original photos (Google Drive is fine) to show bigger images.
 
 ## Must happen before www.ganizzy.info points to the new site
 When the domain moves, **every page of the old ChabadOne site stops working**, including these forms that the new site still links to:
-- Staff Member Application, Winter Day Camp registration (CIT registration moved to the portal, Dec 21, 2026)
+- Winter Day Camp registration (CIT registration moved to the portal, Dec 21, 2026; the Staff Member Application, Dec 27, 2026)
 - Scholarship application, Scholarship donation, T-shirt/swim-shirt order, Pay Online
 
 For each: move it into the portal (simplest for registration, payments and T-shirts), or keep the old site reachable at another address and update the links in `src/site.config.ts`.

@@ -32,9 +32,10 @@ export const site = {
     citRegistration: `${portal}/signup`,
     // The scholarship donation page, in the portal because it takes cards through Square (Dec 22, 2026).
     scholarshipDonation: `${portal}/donate`,
-    // CONFIRM: these still live on the old ChabadOne site. If ganizzy.info moves to this website,
-    // they stop working, so they need a new home first (see docs/REMAINING.md).
-    staffApplication: "https://www.ganizzy.info/templates/articlecco_cdo/aid/4214439/jewish/Staff-Member-Application.htm",
+    // The Staff Member Application, in the portal so applications are saved for the office (Dec 27, 2026).
+    staffApplication: `${portal}/staff-application`,
+    // CONFIRM: this still lives on the old ChabadOne site. If ganizzy.info moves to this website,
+    // it stops working, so it needs a new home first (see docs/REMAINING.md).
     winterRegistration: "https://www.ganizzy.info/templates/articlecco_cdo/aid/6710733/jewish/Winter-Day-Camp-Registration-2026.htm",
     hebrewSchool: "http://funhebrewschool.com",
   },
