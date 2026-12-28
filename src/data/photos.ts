@@ -48,7 +48,7 @@ export const photos = {
   fieldCatch: p("field-catch", "Boys leaping to catch a football on the big grass field", 900, 675),
   // Sent by the camp by email, Dec 16, 2026.
   soccerCourt: p("soccer-court-v2", "Boys playing soccer together on the outdoor court", 1200, 900),
-  poolSunny: p("pool-sunny", "Two campers in Playa Raya shirts smiling by the pool", 1200, 942),
+  poolSunny: p("pool-sunny-camp-shirts", "Two campers in Camp Gan Izzy shirts smiling by the pool", 1200, 942),
   playplaceGirls: p("playplace-girls", "Two girls in Camp Gan Izzy shirts smiling on a ride at an indoor play park", 1200, 900),
   shavingCreamBoys: p("shaving-cream-boys", "Two boys covered in shaving cream, hugging and laughing on the grass", 852, 1080),
   waterparkThumbsBoys: p("waterpark-thumbs-boys", "Three boys in camp shirts giving a thumbs up at a water park", 803, 1080),
@@ -64,6 +64,6 @@ export const photos = {
   seniorThreeGirls: p("senior-three-girls", "Three smiling campers in blue Camp Gan Izzy shirts, arms around each other", 1200, 900),
   citWaterparkGroup: p("cit-waterpark-group", "Smiling girls in Camp Gan Izzy shirts with their counselors at a water park", 1200, 872),
   citPoolBeachBall: p("cit-pool-beach-ball", "A smiling counselor tossing a beach ball to campers in the pool", 1200, 1002),
-  pioneerFourGirls: p("pioneer-four-girls", "Four smiling campers in Playa Raya shirts by the pool, making peace signs", 1200, 800),
+  pioneerFourGirls: p("pioneer-four-girls-camp-shirts", "Four smiling campers in Camp Gan Izzy shirts by the pool, making peace signs", 1200, 800),
   miniPuppet: p("mini-puppet", "A Mini Gan Izzy girl showing the sock puppet she made", 900, 1200),
 };

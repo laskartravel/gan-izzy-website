@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import poolGirlsPlayaRaya from "../../../public/slides/pool-girls-playaraya.jpg";
+import poolGirlsCampShirts from "../../../public/slides/pool-girls-camp-shirts.jpg";
 import { PageHero } from "@/components/page-hero";
 import { pagePhotos } from "@/data/page-photos";
 import { Snapshot } from "@/components/snapshot";
@@ -128,7 +128,7 @@ export default function CampExperiencePage() {
               <p>Campers learn fundamentals through age-appropriate drills and games. We focus on effort, improvement, and enjoying the game, not just winning. Activities are adjusted by age group so younger campers feel successful and older campers stay challenged.</p>
             </div>
           </div>
-          <Image src={poolGirlsPlayaRaya} alt="Four girls in Playa Raya shirts cheering in the pool" sizes="(min-width: 1024px) 40vw, 100vw" placeholder="blur" className="w-full self-center rounded-[2rem] object-cover shadow-xl" />
+          <Image src={poolGirlsCampShirts} alt="Four girls in Camp Gan Izzy shirts cheering in the pool" sizes="(min-width: 1024px) 40vw, 100vw" placeholder="blur" className="w-full self-center rounded-[2rem] object-cover shadow-xl" />
         </div>
       </section>
 
