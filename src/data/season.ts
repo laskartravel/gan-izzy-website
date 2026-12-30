@@ -49,13 +49,15 @@ export const season = {
   ],
 };
 
-// Winter Day Camp, from the old "Winter Day Camp 2026" page.
+// Winter Day Camp, from the old "Winter Day Camp 2026" page. Winter 2026 is over (Dec 30, 2026): the page
+// shows "coming soon" and last winter's trips and prices until the next winter's details are sent.
 export const winter = {
-  name: "Winter Day Camp 2026",
-  dates: "December 28–30, 2026",
+  name: "Winter Day Camp",
+  dates: "Winter 2027 dates coming soon",
+  lastWinter: "Winter Day Camp 2026 (December 28–30, 2026)",
   hours: "9:00 AM – 3:30 PM",
   ages: "Jewish boys and girls aged 5–12",
-  tuition: "$55/day before December 20, $60/day after December 20",
+  tuition: "Last winter: $55/day before December 20, $60/day after December 20",
   lunch: "Available for $7/day",
   shirt: "For safety, please wear a Gan Izzy T-shirt or a blue T-shirt each day of Gan Izzy Winter Camp.",
   days: [

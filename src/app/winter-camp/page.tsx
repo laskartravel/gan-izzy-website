@@ -6,7 +6,7 @@ import { addressLine, phoneDisplay, phoneHref, site } from "@/site.config";
 
 export const metadata: Metadata = {
   title: "Winter Day Camp",
-  description: `Gan Izzy Winter Day Camp, ${winter.dates}: three days, three trips. For Jewish boys and girls aged 5–12.`,
+  description: "Gan Izzy Winter Day Camp: three days, three trips. For Jewish boys and girls aged 5–12. Winter 2027 dates coming soon.",
   alternates: { canonical: "/winter-camp" },
 };
 
@@ -26,6 +26,7 @@ export default function WinterCampPage() {
       </PageHero>
       <section className="container-page mt-16">
         <h2 className="section-title">A new adventure every day</h2>
+        <p className="mt-2 text-navy-700">Last winter&apos;s trips, {winter.lastWinter}:</p>
         <ol className="mt-8 grid gap-5 md:grid-cols-3">
           {winter.days.map((d) => (
             <li key={d.day} className="card">
@@ -47,9 +48,9 @@ export default function WinterCampPage() {
           <p className="mt-6 rounded-2xl bg-sun-300/60 p-4"><strong>T-shirt reminder:</strong> {winter.shirt}</p>
         </div>
         <div className="card self-start bg-sky-500 text-white">
-          <h2 className="text-2xl font-extrabold text-white">Register for winter camp</h2>
-          <p className="mt-2 text-sky-100">Questions? Call <a href={phoneHref} className="underline">{phoneDisplay}</a> or email <a href={`mailto:${site.email}`} className="underline">{site.email}</a>.</p>
-          <a href={site.links.winterRegistration} className="btn-sun mt-6 w-full">Winter camp registration</a>
+          <h2 className="text-2xl font-extrabold text-white">Winter camp registration</h2>
+          {/* Registration was on the old site, which goes away when ganizzy.info moves here (Dec 30, 2026). */}
+          <p className="mt-2 text-sky-100">Registration opens once the Winter 2027 dates are set. Questions? Call <a href={phoneHref} className="underline">{phoneDisplay}</a> or email <a href={`mailto:${site.email}`} className="underline">{site.email}</a>.</p>
         </div>
       </section>
       <section className="container-page mt-14">

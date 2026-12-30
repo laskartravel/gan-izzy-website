@@ -28,15 +28,13 @@ export const site = {
     // The registration and payments portal (a separate project). Verified: these pages exist.
     register: `${portal}/signup`,
     parentLogin: `${portal}/login`,
+    healthForm: `${portal}/files/health-form.pdf`,
     // CITs register in the portal: the parent registers their daughter and chooses CIT (Dec 21, 2026).
     citRegistration: `${portal}/signup`,
     // The scholarship donation page, in the portal because it takes cards through Square (Dec 22, 2026).
     scholarshipDonation: `${portal}/donate`,
     // The Staff Member Application, in the portal so applications are saved for the office (Dec 27, 2026).
     staffApplication: `${portal}/staff-application`,
-    // CONFIRM: this still lives on the old ChabadOne site. If ganizzy.info moves to this website,
-    // it stops working, so it needs a new home first (see docs/REMAINING.md).
-    winterRegistration: "https://www.ganizzy.info/templates/articlecco_cdo/aid/6710733/jewish/Winter-Day-Camp-Registration-2026.htm",
     hebrewSchool: "http://funhebrewschool.com",
   },
 

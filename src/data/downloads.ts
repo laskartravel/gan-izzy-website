@@ -1,6 +1,7 @@
-// Files (PDFs) that still live with the old site. CONFIRM: copy them to this site (public/files) before
-// ganizzy.info moves here, or they stop working (see docs/REMAINING.md).
-const old = "https://www.ganizzy.info/media/pdf";
+import { site } from "../site.config";
+
+// The PDFs were copied from the old site into public/files (Dec 30, 2026), so they keep working once
+// ganizzy.info moves here. The health form lives in the portal, which links to it in Part 2.
 
 // Last summer's (2026) schedules: copied from the old site's "Summer Schedule 2026" page into
 // public/files/schedules (Dec 10, 2026). Each button opens a picture of that week's schedule, made
@@ -19,7 +20,7 @@ export const miniSchedules = schedulesOf("mini-gan-izzy");
 export const showDownloads = false;
 
 export const downloads = [
-  { label: "First Day of Gan Izzy 2026 photo sign (print it, write your child's name, snap a picture!)", href: `${old}/1374/BIlW13746755.pdf` },
-  { label: "Health form", href: "https://ganizzyinfo.clhosting.org/media/pdf/888/IQHb8889900.pdf" },
-  { label: "Six Flags overnight packing list", href: `${old}/1327/iidN13272104.pdf` },
+  { label: "First Day of Gan Izzy 2026 photo sign (print it, write your child's name, snap a picture!)", href: "/files/first-day-photo-sign-2026.pdf" },
+  { label: "Health form", href: site.links.healthForm },
+  { label: "Six Flags overnight packing list", href: "/files/six-flags-overnight-2026.pdf" },
 ];

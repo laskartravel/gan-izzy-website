@@ -6,13 +6,8 @@
 - Larger original photos (Google Drive is fine) to show bigger images.
 
 ## Must happen before www.ganizzy.info points to the new site
-When the domain moves, **every page of the old ChabadOne site stops working**, including these forms that the new site still links to:
-- Winter Day Camp registration (CIT registration moved to the portal, Dec 21, 2026; the Staff Member Application, Dec 27, 2026)
-- Scholarship application, Scholarship donation, T-shirt/swim-shirt order, Pay Online
-
-For each: move it into the portal (simplest for registration, payments and T-shirts), or keep the old site reachable at another address and update the links in `src/site.config.ts`.
-Also copy the 13 PDFs (`src/data/downloads.ts`) into `public/files/` and change their links.
-The galleries load photos from ChabadOne's photo server (w2.chabad.org) and the videos from its video host (www1.clhosting.org): they keep working only while the ChabadOne account stays open. To be safe, download them and host them elsewhere (e.g. Vercel Blob or Cloudinary; that's a decision for you).
+Done (Dec 30, 2026): Winter camp registration link removed (page says "Winter 2027 dates coming soon"); the PDFs copied into `public/files` (the health form into the portal's `public/files`); search engines list the site only on www.ganizzy.info (test addresses send `X-Robots-Tag: noindex`), so no setting is needed after the move.
+Still open: ChabadOne must point ganizzy.info to Vercel. The galleries load photos from ChabadOne's photo server (w2.chabad.org) and the videos from its video host (www1.clhosting.org): they keep working only while the ChabadOne account stays open.
 
 ## Set up when deploying (see docs/DEPLOY.md)
 - New GitHub repository and a new Vercel project for this site (separate from the portal).
